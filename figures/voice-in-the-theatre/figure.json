@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "voice-in-the-theatre",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/232",
+  "minHeightPx": 436,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "wave": {
+      "type": "number",
+      "min": 10,
+      "max": 100,
+      "default": 80,
+      "step": 1
+    },
+    "wall": {
+      "type": "number",
+      "min": 0,
+      "max": 40,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "all-hear",
+      "label": {
+        "en": "The voice spreads in circles, and one line touches the edges of all the seats.",
+        "es-MX": "La voz se extiende en círculos, y una recta toca los bordes de todos los asientos."
+      },
+      "params": {},
+      "file": "plates/all-hear.svg",
+      "format": "svg"
+    },
+    {
+      "id": "too-high",
+      "label": {
+        "en": "A cross-aisle with too high a wall throws the voice back from the rows above.",
+        "es-MX": "Un pasillo con un muro demasiado alto aparta la voz de las filas de arriba."
+      },
+      "params": {
+        "wall": 28
+      },
+      "file": "plates/too-high.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A theatre cut from the stage to the highest seat. The voice spreads from the actor in circles, like waves in water, and also upwards. A straight line touches the edges of all the seats, so no row stands in the way of another. When the wall behind the cross-aisle is made higher than the slope, the rows above it lie in its shadow.",
+      "es-MX": "Un teatro cortado desde la escena hasta el asiento más alto. La voz se extiende desde el actor en círculos, como ondas en el agua, y también hacia arriba. Una recta toca los bordes de todos los asientos, así que ninguna fila estorba a otra. Si el muro detrás del pasillo se hace más alto que la pendiente, las filas de arriba quedan en su sombra."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

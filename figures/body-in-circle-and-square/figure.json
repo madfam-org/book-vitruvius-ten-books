@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "body-in-circle-and-square",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/312",
+  "minHeightPx": 532,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "arms": {
+      "type": "number",
+      "min": 0,
+      "max": 42,
+      "default": 20,
+      "step": 1
+    },
+    "form": {
+      "type": "enum",
+      "values": [
+        "both",
+        "square",
+        "circle"
+      ],
+      "default": "both"
+    }
+  },
+  "plates": [
+    {
+      "id": "circle-and-square",
+      "label": {
+        "en": "The circle about the navel and the square about the height and the arms.",
+        "es-MX": "El círculo con centro en el ombligo y el cuadrado de la estatura y los brazos."
+      },
+      "params": {},
+      "file": "plates/circle-and-square.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-square",
+      "label": {
+        "en": "The square: the arms stretched out are as long as the body is high.",
+        "es-MX": "El cuadrado: los brazos extendidos miden lo mismo que la estatura."
+      },
+      "params": {
+        "form": "square"
+      },
+      "file": "plates/the-square.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-circle",
+      "label": {
+        "en": "The circle: its centre is the navel, and it touches hands and feet.",
+        "es-MX": "El círculo: su centro es el ombligo, y toca manos y pies."
+      },
+      "params": {
+        "form": "circle"
+      },
+      "file": "plates/the-circle.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A man stands with his arms stretched out. The distance between his finger tips is equal to his height, so a square goes round him. The same man, with his legs spread and his arms raised, is touched at the hands and feet by a circle whose centre is his navel. The slider raises the arms: at 20 degrees the fingers come to the circle.",
+      "es-MX": "Un hombre está de pie con los brazos extendidos. La distancia entre las puntas de sus dedos es igual a su estatura, así que lo rodea un cuadrado. El mismo hombre, con las piernas abiertas y los brazos levantados, es tocado en manos y pies por un círculo cuyo centro es su ombligo. El control levanta los brazos: a los 20 grados los dedos llegan al círculo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

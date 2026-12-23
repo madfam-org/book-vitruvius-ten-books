@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ionic-volute",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/290",
+  "minHeightPx": 460,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 8,
+      "default": 8,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "eight-quarters",
+      "label": {
+        "en": "Eight quarters of a circle, each half a part smaller, wind twice round to the eye.",
+        "es-MX": "Ocho cuartos de círculo, cada uno media parte menor, dan dos vueltas hasta el ojo."
+      },
+      "params": {},
+      "file": "plates/eight-quarters.svg",
+      "format": "svg"
+    },
+    {
+      "id": "first-quarter",
+      "label": {
+        "en": "The first quarter: the compasses are opened four and a quarter parts.",
+        "es-MX": "El primer cuarto: el compás se abre cuatro partes y un cuarto."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/first-quarter.svg",
+      "format": "svg"
+    },
+    {
+      "id": "four-quarters",
+      "label": {
+        "en": "After four quarters the line has gone once round.",
+        "es-MX": "Tras cuatro cuartos la línea ha dado una vuelta."
+      },
+      "params": {
+        "step": 4
+      },
+      "file": "plates/four-quarters.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Under the abacus eight parts are measured down. The eye is a small circle one part across, its centre four and a half parts below the abacus. The compasses then draw one quarter of a circle after another. Each is half a part smaller than the last, and its centre is the next corner of a little square inside the eye. After eight quarters the line has gone twice round and reaches the eye. The little square is ours: the figure that he promised at the end of the book is lost, and this is the simplest drawing that keeps all his measures.",
+      "es-MX": "Bajo el ábaco se miden ocho partes hacia abajo. El ojo es un círculo pequeño de una parte de ancho, con su centro cuatro partes y media bajo el ábaco. El compás traza entonces un cuarto de círculo tras otro. Cada uno es media parte menor que el anterior, y su centro es la siguiente esquina de un cuadradito dentro del ojo. Tras ocho cuartos la línea ha dado dos vueltas y llega al ojo. El cuadradito es nuestro: la figura que él prometió al final del libro se perdió, y éste es el dibujo más sencillo que respeta todas sus medidas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

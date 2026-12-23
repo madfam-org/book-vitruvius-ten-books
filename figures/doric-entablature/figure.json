@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "doric-entablature",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/262",
+  "minHeightPx": 426,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "show": {
+      "type": "enum",
+      "values": [
+        "triglyph",
+        "metope",
+        "guttae",
+        "corona"
+      ],
+      "default": "triglyph"
+    }
+  },
+  "plates": [
+    {
+      "id": "triglyph",
+      "label": {
+        "en": "The triglyph: six parts broad, three bars and their channels.",
+        "es-MX": "El triglifo: seis partes de ancho, tres barras y sus canales."
+      },
+      "params": {},
+      "file": "plates/triglyph.svg",
+      "format": "svg"
+    },
+    {
+      "id": "metope",
+      "label": {
+        "en": "The metope is square, a module and a half each way.",
+        "es-MX": "La metopa es cuadrada, de módulo y medio por lado."
+      },
+      "params": {
+        "show": "metope"
+      },
+      "file": "plates/metope.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Part of a Doric entablature. The triglyph is one module broad and one and a half high. Its breadth is six parts: three bars, two whole channels between them, and half a channel at each edge. The metopes beside it are square. Under the band hang six drops. The corona covers all.",
+      "es-MX": "Parte de un entablamento dórico. El triglifo tiene un módulo de ancho y uno y medio de alto. Su anchura son seis partes: tres barras, dos canales enteros entre ellas y medio canal en cada borde. Las metopas de al lado son cuadradas. Bajo la banda cuelgan seis gotas. La corona lo cubre todo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

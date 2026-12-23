@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "rolling-stones",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/346",
+  "minHeightPx": 573,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "gone": {
+      "type": "number",
+      "min": 0,
+      "max": 200,
+      "default": 30,
+      "step": 1
+    },
+    "load": {
+      "type": "enum",
+      "values": [
+        "shaft",
+        "architrave",
+        "pedestal"
+      ],
+      "default": "shaft"
+    }
+  },
+  "plates": [
+    {
+      "id": "shaft",
+      "label": {
+        "en": "Chersiphron’s frame: the shaft of the column is its own wheel.",
+        "es-MX": "El marco de Quersifrón: el fuste de la columna es su propia rueda."
+      },
+      "params": {},
+      "file": "plates/shaft.svg",
+      "format": "svg"
+    },
+    {
+      "id": "architrave",
+      "label": {
+        "en": "Metagenes’ wheels: the architrave is the axle.",
+        "es-MX": "Las ruedas de Metágenes: el arquitrabe es el eje."
+      },
+      "params": {
+        "load": "architrave"
+      },
+      "file": "plates/architrave.svg",
+      "format": "svg"
+    },
+    {
+      "id": "pedestal",
+      "label": {
+        "en": "Paconius’ machine: the rope pulls on one side, and the load swerves.",
+        "es-MX": "La máquina de Paconio: la cuerda tira de un lado y la carga se desvía."
+      },
+      "params": {
+        "load": "pedestal",
+        "gone": 20
+      },
+      "file": "plates/pedestal.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A stone on the road, from above and from the side. A column shaft rolls on itself inside a wooden frame that the oxen pull by both ends. An architrave is square, so wheels twelve feet high were built round its ends and it became their axle. Paconius built wheels of fifteen feet round a pedestal and drew by a rope wound about bars between them. The rope uncoils from one side of the stone to the other, so the pull is seldom in the middle and the load swerves. The thickness of the shaft and of the rope and the breadth of the coil are our own.",
+      "es-MX": "Una piedra en el camino, desde arriba y de lado. El fuste de una columna rueda sobre sí mismo dentro de un marco de madera del que los bueyes tiran por los dos extremos. Un arquitrabe es cuadrado, así que se construyeron ruedas de doce pies en sus extremos y él fue su eje. Paconio puso ruedas de quince pies en torno a un pedestal y tiró de una cuerda enrollada en barras entre ellas. La cuerda se desenrolla de un lado de la piedra al otro, así que casi nunca tira del centro y la carga se desvía. El grueso del fuste y de la cuerda y el ancho del rollo son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

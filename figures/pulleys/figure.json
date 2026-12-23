@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "pulleys",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/344",
+  "minHeightPx": 571,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "rise": {
+      "type": "number",
+      "min": 0,
+      "max": 10,
+      "default": 4,
+      "step": 0.5
+    },
+    "machine": {
+      "type": "enum",
+      "values": [
+        "trispast",
+        "pentaspast",
+        "polyspast"
+      ],
+      "default": "trispast"
+    }
+  },
+  "plates": [
+    {
+      "id": "trispast",
+      "label": {
+        "en": "The trispast: the load hangs on three parts of one rope.",
+        "es-MX": "El trispasto: la carga cuelga de tres tramos de una cuerda."
+      },
+      "params": {},
+      "file": "plates/trispast.svg",
+      "format": "svg"
+    },
+    {
+      "id": "pentaspast",
+      "label": {
+        "en": "The pentaspast: three sheaves above and two below.",
+        "es-MX": "El pentaspasto: tres poleas arriba y dos abajo."
+      },
+      "params": {
+        "machine": "pentaspast"
+      },
+      "file": "plates/pentaspast.svg",
+      "format": "svg"
+    },
+    {
+      "id": "polyspast",
+      "label": {
+        "en": "The polyspast: one timber, three ropes, and three rows of men.",
+        "es-MX": "El polispasto: un madero, tres cuerdas y tres filas de hombres."
+      },
+      "params": {
+        "machine": "polyspast"
+      },
+      "file": "plates/polyspast.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A crane seen from the side, with one rope drawn in red. The rope runs up and down between a block at the top and a block that hangs on the load. With three sheaves the load hangs on three parts of the rope, with five on five; so each part carries that share of the weight, and that many feet of rope come in for every foot the load rises. The polyspast stands on one timber and has three such ropes side by side, each with six parts, pulled by three rows of men through a third block at the foot. The sizes of the sheaves are our own.",
+      "es-MX": "Una grúa vista de lado, con una cuerda dibujada en rojo. La cuerda sube y baja entre un aparejo de arriba y otro que cuelga con la carga. Con tres poleas la carga cuelga de tres tramos de cuerda; con cinco, de cinco. Cada tramo lleva esa parte del peso, y por cada pie que sube la carga entran otros tantos pies de cuerda. El polispasto se apoya en un solo madero y tiene tres cuerdas iguales, cada una con seis tramos, de las que tiran tres filas de hombres por un tercer aparejo al pie. Los tamaños de las poleas son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

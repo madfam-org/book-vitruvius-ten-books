@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "a-line-to-the-sky",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "wall": {
+      "type": "number",
+      "min": 6,
+      "max": 40,
+      "default": 26,
+      "step": 1
+    },
+    "win": {
+      "type": "number",
+      "min": 4,
+      "max": 24,
+      "default": 6,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "low-window",
+      "label": {
+        "en": "A line from the top of the wall to the window shows how much sky is left.",
+        "es-MX": "Una línea desde lo alto del muro hasta la ventana muestra cuánto cielo queda."
+      },
+      "params": {},
+      "file": "plates/low-window.svg",
+      "format": "svg"
+    },
+    {
+      "id": "high-window",
+      "label": {
+        "en": "A higher window sees more of the sky over the same wall.",
+        "es-MX": "Una ventana más alta ve más cielo sobre el mismo muro."
+      },
+      "params": {
+        "win": 22
+      },
+      "file": "plates/high-window.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A house at the right and a neighbour’s wall at the left. A line is stretched from the top of the wall to the place where the window is wanted. The blue part is the sky that can be seen above that line. If enough of it is left, the wall will not take away the light. If not, the window must be put higher. The bounds in degrees are ours; he asks only for a considerable space.",
+      "es-MX": "Una casa a la derecha y el muro de un vecino a la izquierda. Se tiende una línea desde lo alto del muro hasta el lugar donde se quiere la ventana. La parte azul es el cielo que se ve por encima de la línea. Si queda bastante, el muro no quitará la luz. Si no, hay que poner la ventana más arriba. Los límites en grados son nuestros; él sólo pide un espacio considerable."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "an-odd-number-of-steps",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/216",
+  "minHeightPx": 417,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "steps": {
+      "type": "number",
+      "min": 3,
+      "max": 10,
+      "default": 7,
+      "step": 1
+    },
+    "rise": {
+      "type": "number",
+      "min": 9,
+      "max": 10,
+      "default": 9.5,
+      "step": 0.25
+    }
+  },
+  "plates": [
+    {
+      "id": "seven-steps",
+      "label": {
+        "en": "Seven steps: the right foot is on the first and on the last.",
+        "es-MX": "Siete escalones: el pie derecho está en el primero y en el último."
+      },
+      "params": {},
+      "file": "plates/seven-steps.svg",
+      "format": "svg"
+    },
+    {
+      "id": "six-steps",
+      "label": {
+        "en": "Six steps: the left foot is the first to reach the temple.",
+        "es-MX": "Seis escalones: el pie izquierdo es el primero en llegar al templo."
+      },
+      "params": {
+        "steps": 6
+      },
+      "file": "plates/six-steps.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The steps in front of a temple, seen from the side, with a foot on each. The right foot, in red, is put on the first step, and the feet change at every step. With an odd number of steps the right foot is also the first to reach the floor of the temple. With an even number it is the left.",
+      "es-MX": "Los escalones del frente de un templo, vistos de lado, con un pie en cada uno. El pie derecho, en rojo, se pone en el primer escalón, y los pies alternan. Con un número impar de escalones, el pie derecho es también el primero en llegar al piso del templo. Con un número par es el izquierdo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

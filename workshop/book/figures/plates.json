@@ -1,0 +1,255 @@
+{
+ "eight-winds": [
+  "the-eight-quarters",
+  "the-two-shadows",
+  "north-and-south",
+  "the-sixteenth-parts"
+ ],
+ "streets-and-winds": [
+  "between-two-winds",
+  "full-in-the-wind"
+ ],
+ "towers-of-the-wall": [
+  "within-a-bowshot",
+  "too-far-apart"
+ ],
+ "brick-bond": [
+  "four-courses"
+ ],
+ "kinds-of-wall": [
+  "the-net",
+  "the-rubble",
+  "equal-courses",
+  "unequal-courses",
+  "stones-right-through"
+ ],
+ "body-in-circle-and-square": [
+  "circle-and-square",
+  "the-square",
+  "the-circle"
+ ],
+ "members-of-the-body": [
+  "the-face",
+  "the-foot",
+  "the-forearm"
+ ],
+ "kinds-of-temple": [
+  "peripteral",
+  "in-antis",
+  "prostyle",
+  "pseudodipteral",
+  "dipteral",
+  "hypaethral"
+ ],
+ "spacing-of-columns": [
+  "eustyle",
+  "pycnostyle",
+  "diastyle",
+  "araeostyle"
+ ],
+ "diminution-of-columns": [
+  "twenty-four-feet",
+  "fifteen-feet",
+  "fifty-feet"
+ ],
+ "an-odd-number-of-steps": [
+  "seven-steps",
+  "six-steps"
+ ],
+ "scamilli": [
+  "seven-blocks",
+  "a-level-course"
+ ],
+ "bases": [
+  "attic",
+  "ionic"
+ ],
+ "ionic-volute": [
+  "eight-quarters",
+  "first-quarter",
+  "four-quarters"
+ ],
+ "ionic-capital": [
+  "front"
+ ],
+ "ionic-entablature": [
+  "plain-frieze",
+  "with-reliefs"
+ ],
+ "flutes": [
+  "ionic",
+  "doric"
+ ],
+ "corinthian-capital": [
+  "front-and-plan",
+  "abacus"
+ ],
+ "timber-to-stone": [
+  "in-stone",
+  "in-timber",
+  "blue-boards"
+ ],
+ "doric-front": [
+  "six-diastyle",
+  "four-systyle",
+  "corner-triglyph"
+ ],
+ "doric-entablature": [
+  "triglyph",
+  "metope"
+ ],
+ "cella": [
+  "thirty-feet",
+  "fifty-feet"
+ ],
+ "doorway": [
+  "doric",
+  "ionic"
+ ],
+ "tuscan-temple": [
+  "three-cells",
+  "wings"
+ ],
+ "round-temple": [
+  "peripteral",
+  "monopteral"
+ ],
+ "basilica-at-fano": [
+  "plan",
+  "two-more"
+ ],
+ "voice-in-the-theatre": [
+  "all-hear",
+  "too-high"
+ ],
+ "tetrachords": [
+  "three-classes"
+ ],
+ "sounding-vessels": [
+  "small-theatre",
+  "highest-range"
+ ],
+ "roman-theatre": [
+  "whole-plan",
+  "four-triangles"
+ ],
+ "greek-theatre": [
+  "whole-plan",
+  "three-centres"
+ ],
+ "sweating-bath": [
+  "half-open"
+ ],
+ "palaestra": [
+  "plan"
+ ],
+ "a-block-into-the-sea": [
+  "the-fall",
+  "on-the-sand"
+ ],
+ "the-heaven-as-a-harp": [
+  "harp"
+ ],
+ "atrium": [
+  "two-thirds",
+  "diagonal"
+ ],
+ "a-line-to-the-sky": [
+  "low-window",
+  "high-window"
+ ],
+ "retaining-wall": [
+  "tied"
+ ],
+ "layers-of-a-floor": [
+  "in-the-house",
+  "in-the-open"
+ ],
+ "chorobates": [
+  "level",
+  "tilted"
+ ],
+ "water-across-a-valley": [
+  "venter",
+  "elbow"
+ ],
+ "lead-pipes": [
+  "fifty"
+ ],
+ "doubling-the-square": [
+  "doubled"
+ ],
+ "stairs-by-three-four-five": [
+  "staircase",
+  "squares"
+ ],
+ "crown-of-hiero": [
+  "a-quarter-silver"
+ ],
+ "ants-on-the-wheel": [
+  "seven-ants"
+ ],
+ "phases-of-the-moon": [
+  "seventh-day",
+  "berosus"
+ ],
+ "analemma": [
+  "rome",
+  "equinox",
+  "rays"
+ ],
+ "water-clock": [
+  "june",
+  "december"
+ ],
+ "pulleys": [
+  "trispast",
+  "pentaspast",
+  "polyspast"
+ ],
+ "rolling-stones": [
+  "shaft",
+  "architrave",
+  "pedestal"
+ ],
+ "lever-and-steelyard": [
+  "pressed-down",
+  "heaved-up",
+  "steelyard"
+ ],
+ "water-wheels": [
+  "drum",
+  "boxes",
+  "chain"
+ ],
+ "water-mill": [
+  "ten-teeth"
+ ],
+ "water-screw": [
+  "set-up",
+  "ruled"
+ ],
+ "pump": [
+  "at-work"
+ ],
+ "water-organ": [
+  "sounding",
+  "silent"
+ ],
+ "hodometer": [
+  "two-miles"
+ ],
+ "catapult": [
+  "three-inch",
+  "six-inch"
+ ],
+ "ballista-holes": [
+  "hundred-and-sixty"
+ ],
+ "siege-machines": [
+  "larger-tower",
+  "ram-tortoise",
+  "hegetor",
+  "city-taker"
+ ]
+}

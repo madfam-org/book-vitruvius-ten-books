@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "sweating-bath",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 433,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "disc": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 30,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "half-open",
+      "label": {
+        "en": "A round sweating bath: the disc under the opening rules the heat.",
+        "es-MX": "Un baño de sudor redondo: el disco bajo la abertura gobierna el calor."
+      },
+      "params": {},
+      "file": "plates/half-open.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A round room under a dome, cut in two. It is as high up to the dome as it is wide. In the middle of the dome is an opening with a bronze disc on chains: let down, it lets the heat out; drawn up, it keeps it in. The floor hangs on small brick pillars two feet high. The heat of the furnace runs under it, and the ground slopes toward the fire.",
+      "es-MX": "Un cuarto redondo bajo una cúpula, cortado por la mitad. Hasta la cúpula es tan alto como ancho. En el centro de la cúpula hay una abertura con un disco de bronce colgado de cadenas: si se baja, deja salir el calor; si se sube, lo guarda. El piso cuelga sobre pilares de ladrillo de dos pies. El calor del horno corre debajo, y el suelo baja hacia el fuego."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

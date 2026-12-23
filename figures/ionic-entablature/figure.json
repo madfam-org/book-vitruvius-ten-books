@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ionic-entablature",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/316",
+  "minHeightPx": 537,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 12,
+      "max": 30,
+      "default": 24,
+      "step": 1
+    },
+    "relief": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "plain-frieze",
+      "label": {
+        "en": "Over a column of 24 feet: architrave, frieze, dentils and corona.",
+        "es-MX": "Sobre una columna de 24 pies: arquitrabe, friso, dentículos y corona."
+      },
+      "params": {},
+      "file": "plates/plain-frieze.svg",
+      "format": "svg"
+    },
+    {
+      "id": "with-reliefs",
+      "label": {
+        "en": "A frieze with reliefs is a fourth higher than the architrave.",
+        "es-MX": "Un friso con relieves es una cuarta parte más alto que el arquitrabe."
+      },
+      "params": {
+        "relief": true
+      },
+      "file": "plates/with-reliefs.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The beams above an Ionic column, seen from the front with the edge at the right. The architrave has three bands, of three, four and five parts. Then come the frieze, the row of dentils and the overhanging corona. The higher the column, the greater the share of its height that the architrave takes. The drawing keeps all columns equally high, so the beams swell as the slider goes up. The table gives twelfths of a Roman foot. Up to fifteen feet he gives the architrave half the thickness of the column; we take a column nine and a half thicknesses high.",
+      "es-MX": "Las vigas sobre una columna jónica, vistas de frente, con el borde a la derecha. El arquitrabe tiene tres bandas, de tres, cuatro y cinco partes. Siguen el friso, la fila de dentículos y la corona saliente. Cuanto más alta es la columna, mayor es la parte de su altura que toma el arquitrabe. El dibujo muestra todas las columnas igual de altas, así que las vigas crecen al subir el control. La tabla da doceavos de pie romano. Hasta quince pies él da al arquitrabe la mitad del grueso de la columna; tomamos una columna de nueve gruesos y medio de alto."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

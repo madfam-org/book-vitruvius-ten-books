@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-organ",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/372",
+  "minHeightPx": 650,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 6,
+      "step": 1
+    },
+    "cock": {
+      "type": "boolean",
+      "default": true
+    },
+    "press": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "plates": [
+    {
+      "id": "sounding",
+      "label": {
+        "en": "The pump pushes, the key is down, and the pipe sounds.",
+        "es-MX": "La bomba empuja, la tecla está abajo y el tubo suena."
+      },
+      "params": {},
+      "file": "plates/sounding.svg",
+      "format": "svg"
+    },
+    {
+      "id": "silent",
+      "label": {
+        "en": "The pump takes breath, the slider is shut, and the water holds the wind.",
+        "es-MX": "La bomba toma aire, la regla está cerrada y el agua sostiene el viento."
+      },
+      "params": {
+        "press": false,
+        "turn": 30
+      },
+      "file": "plates/silent.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The organ cut open, with one of its pumps, one channel and one pipe. A lever raises the bottom of the pump and drives air through a pipe under a funnel that stands in water. The air presses the water down inside the funnel, so it stands higher outside, and its weight keeps the wind steady while the pump takes breath. From the funnel the wind goes up into the windchest, through a cock into the channel, and, when a key draws the slider so that its hole lies under the pipe, into the pipe. Valves are red. He gives few measures, and this drawing is our own reading of his words.",
+      "es-MX": "El órgano abierto, con una de sus bombas, un canal y un tubo. Una palanca levanta el fondo de la bomba y empuja aire por un conducto hasta debajo de un embudo que está en el agua. El aire hace bajar el agua dentro del embudo, así que afuera sube, y su peso mantiene parejo el viento mientras la bomba toma aire. Del embudo el viento sube a la caja, pasa por una llave al canal y, cuando una tecla mueve la regla y su agujero queda bajo el tubo, entra en él. Las válvulas son rojas. Él da pocas medidas, y este dibujo es nuestra lectura de sus palabras."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

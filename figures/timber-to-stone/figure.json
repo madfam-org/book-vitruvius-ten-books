@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "timber-to-stone",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 395,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 4,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "in-stone",
+      "label": {
+        "en": "In stone: triglyphs where the ends of the beams were, metopes between.",
+        "es-MX": "En piedra: triglifos donde estaban los extremos de las vigas, y metopas entre ellos."
+      },
+      "params": {},
+      "file": "plates/in-stone.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-timber",
+      "label": {
+        "en": "In timber: the ends of the tie-beams stick out over the main beam.",
+        "es-MX": "En madera: los extremos de las vigas sobresalen de la viga maestra."
+      },
+      "params": {
+        "step": 0
+      },
+      "file": "plates/in-timber.svg",
+      "format": "svg"
+    },
+    {
+      "id": "blue-boards",
+      "label": {
+        "en": "Boards painted with blue wax cover the cut ends.",
+        "es-MX": "Unas tablas pintadas con cera azul cubren los extremos cortados."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/blue-boards.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Five steps. Beams lie across the main beam and stick out. The wall between them is closed. The ends are cut off. Boards painted with blue wax hide the cuts. At last masons carve the same in stone, with triglyphs where the boards were, metopes between them, and slabs under the cornice where the rafters came out.",
+      "es-MX": "Cinco pasos. Las vigas descansan sobre la viga maestra y sobresalen. Se cierra el muro entre ellas. Se cortan los extremos. Unas tablas pintadas con cera azul ocultan los cortes. Al final los canteros labran lo mismo en piedra: triglifos donde estaban las tablas, metopas entre ellos, y losas bajo la cornisa donde salían los pares."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

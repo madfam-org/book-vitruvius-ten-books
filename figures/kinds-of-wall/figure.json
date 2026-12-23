@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "kinds-of-wall",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/230",
+  "minHeightPx": 433,
+  "maxPayloadKb": 112,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "incertum",
+        "reticulatum",
+        "isodomum",
+        "pseudisodomum",
+        "emplecton"
+      ],
+      "default": "reticulatum"
+    },
+    "line": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "the-net",
+      "label": {
+        "en": "Opus reticulatum. Its joints lie in straight lines, and a crack follows them.",
+        "es-MX": "Opus reticulatum. Sus juntas están en líneas rectas, y una grieta las sigue."
+      },
+      "params": {
+        "line": true
+      },
+      "file": "plates/the-net.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-rubble",
+      "label": {
+        "en": "Opus incertum: rubble that overlaps.",
+        "es-MX": "Opus incertum: piedra irregular que se traslapa."
+      },
+      "params": {
+        "kind": "incertum"
+      },
+      "file": "plates/the-rubble.svg",
+      "format": "svg"
+    },
+    {
+      "id": "equal-courses",
+      "label": {
+        "en": "Isodomum: all the courses have the same height.",
+        "es-MX": "Isódomo: todas las hiladas tienen la misma altura."
+      },
+      "params": {
+        "kind": "isodomum"
+      },
+      "file": "plates/equal-courses.svg",
+      "format": "svg"
+    },
+    {
+      "id": "unequal-courses",
+      "label": {
+        "en": "Pseudisodomum: the courses have unequal heights.",
+        "es-MX": "Pseudisódomo: las hiladas tienen alturas desiguales."
+      },
+      "params": {
+        "kind": "pseudisodomum"
+      },
+      "file": "plates/unequal-courses.svg",
+      "format": "svg"
+    },
+    {
+      "id": "stones-right-through",
+      "label": {
+        "en": "Emplecton in the Greek manner, with stones that go right through.",
+        "es-MX": "Emplecton a la manera griega, con piedras que atraviesan el muro."
+      },
+      "params": {
+        "kind": "emplecton"
+      },
+      "file": "plates/stones-right-through.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left is the face of a wall, and at the right the same wall cut across. In opus reticulatum the squares stand on their corners and form a net: their joints are straight lines from the top to the bottom. In opus incertum stones of every shape overlap. The two Greek walls have level courses, equal or unequal, and the joints never fall one over another. In the emplecton some stones, drawn in red, go right through the wall.",
+      "es-MX": "A la izquierda está la cara de un muro, y a la derecha el mismo muro cortado de través. En el opus reticulatum los cuadros se apoyan en una esquina y forman una red: sus juntas son líneas rectas de arriba abajo. En el opus incertum se traslapan piedras de toda forma. Los dos muros griegos tienen hiladas a nivel, iguales o desiguales, y las juntas nunca caen una sobre otra. En el emplecton algunas piedras, dibujadas en rojo, atraviesan todo el muro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

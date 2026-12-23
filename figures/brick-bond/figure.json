@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "brick-bond",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/246",
+  "minHeightPx": 453,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "courses": {
+      "type": "number",
+      "min": 1,
+      "max": 6,
+      "default": 4,
+      "step": 1
+    },
+    "kind": {
+      "type": "enum",
+      "values": [
+        "tetradoron",
+        "pentadoron"
+      ],
+      "default": "tetradoron"
+    }
+  },
+  "plates": [
+    {
+      "id": "four-courses",
+      "label": {
+        "en": "Four courses: whole bricks and half-bricks change places from one to the next.",
+        "es-MX": "Cuatro hiladas: los ladrillos enteros y los medios cambian de lugar de una a otra."
+      },
+      "params": {},
+      "file": "plates/four-courses.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A piece of wall built of square bricks and half-bricks. In one course the whole bricks, tinted red, are on the near face and the half-bricks behind them. In the next course it is the other way round. The joints of each course fall on the middle of the bricks below, and the joint inside the wall changes its place from course to course, so the two faces are bound together.",
+      "es-MX": "Un trozo de muro hecho de ladrillos cuadrados y medios ladrillos. En una hilada los ladrillos enteros, teñidos de rojo, están en la cara de este lado y los medios detrás. En la siguiente es al revés. Las juntas de cada hilada caen a la mitad de los ladrillos de abajo, y la junta interior cambia de lugar de una hilada a otra, de modo que las dos caras quedan trabadas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

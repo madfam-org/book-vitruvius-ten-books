@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "streets-and-winds",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "300/306",
+  "minHeightPx": 613,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 45,
+      "default": 22.5,
+      "step": 0.5
+    },
+    "wind": {
+      "type": "enum",
+      "values": [
+        "septentrio",
+        "aquilo",
+        "solanus",
+        "eurus",
+        "auster",
+        "africus",
+        "favonius",
+        "caurus"
+      ],
+      "default": "septentrio"
+    }
+  },
+  "plates": [
+    {
+      "id": "between-two-winds",
+      "label": {
+        "en": "Streets on the line between two winds: the wind breaks on the corners.",
+        "es-MX": "Calles en la línea entre dos vientos: el viento se rompe en las esquinas."
+      },
+      "params": {},
+      "file": "plates/between-two-winds.svg",
+      "format": "svg"
+    },
+    {
+      "id": "full-in-the-wind",
+      "label": {
+        "en": "Streets that point to the north: Septentrio blows down their whole length.",
+        "es-MX": "Calles que apuntan al norte: Septentrio sopla por todo su largo."
+      },
+      "params": {
+        "turn": 0
+      },
+      "file": "plates/full-in-the-wind.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A round town, with north above. Its blocks of houses are divided by two sets of streets at right angles. An arrow shows one of the eight winds. When the streets point to the north, a wind blows straight down them. When they are turned by 22½ degrees, to the line between the quarters of two winds, every wind strikes the corners of the blocks and is broken.",
+      "es-MX": "Una ciudad redonda, con el norte arriba. Sus manzanas están divididas por dos series de calles en ángulo recto. Una flecha muestra uno de los ocho vientos. Cuando las calles apuntan al norte, el viento sopla de lleno por ellas. Cuando se giran 22½ grados, hasta la línea entre los cuartos de dos vientos, todo viento da contra las esquinas de las manzanas y se rompe."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "palaestra",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/330",
+  "minHeightPx": 508,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "room": {
+      "type": "enum",
+      "values": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "K",
+        "L"
+      ],
+      "default": "B"
+    }
+  },
+  "plates": [
+    {
+      "id": "plan",
+      "label": {
+        "en": "The palaestra: a court of colonnades, with the rooms behind the southern one.",
+        "es-MX": "La palestra: un patio de pórticos, con los cuartos detrás del pórtico sur."
+      },
+      "params": {},
+      "file": "plates/plan.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan of a palaestra with north on top. Four colonnades stand round a square court. The walk round it is two stadia, or twelve hundred and fifty feet. Three have recesses A with seats. The one on the south is double, against driving rain, and behind it lie the rooms: the young men’s hall B in the middle, C, D and E to the right, F, G and H to the left, and the hot rooms I, K and L behind these. Right and left are those of the page. The sizes of the rooms are ours, but for the proportions that he gives.",
+      "es-MX": "La planta de una palestra con el norte arriba. Cuatro pórticos rodean un patio cuadrado. La vuelta mide dos estadios, es decir, mil doscientos cincuenta pies. Tres tienen nichos A con asientos. El del sur es doble, contra la lluvia con viento, y detrás están los cuartos: la sala de los jóvenes B en medio, C, D y E a la derecha, F, G y H a la izquierda, y detrás de éstos los cuartos calientes I, K y L. Derecha e izquierda son las de la página. Los tamaños de los cuartos son nuestros, salvo las proporciones que él da."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

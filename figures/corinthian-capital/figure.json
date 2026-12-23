@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "corinthian-capital",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/240",
+  "minHeightPx": 400,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "show": {
+      "type": "enum",
+      "values": [
+        "all",
+        "low",
+        "second",
+        "stalks",
+        "abacus"
+      ],
+      "default": "all"
+    }
+  },
+  "plates": [
+    {
+      "id": "front-and-plan",
+      "label": {
+        "en": "The Corinthian capital from the front, and its abacus from above.",
+        "es-MX": "El capitel corintio de frente, y su ábaco visto desde arriba."
+      },
+      "params": {},
+      "file": "plates/front-and-plan.svg",
+      "format": "svg"
+    },
+    {
+      "id": "abacus",
+      "label": {
+        "en": "The abacus is one seventh of the height, and its diagonal twice the height.",
+        "es-MX": "El ábaco es la séptima parte de la altura, y su diagonal el doble de ella."
+      },
+      "params": {
+        "show": "abacus"
+      },
+      "file": "plates/abacus.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The Corinthian capital is as high as the column is thick. The abacus on top is one seventh of that. Below it are three equal parts: low leaves, higher leaves, and the stalks that end in volutes under the four corners. At the right the abacus is seen from above: its diagonal, in red, is twice the height of the capital, and its sides curve inward by one ninth.",
+      "es-MX": "El capitel corintio es tan alto como gruesa es la columna. El ábaco de arriba es la séptima parte. Debajo hay tres partes iguales: hojas bajas, hojas más altas y los tallos que terminan en volutas bajo las cuatro esquinas. A la derecha se ve el ábaco desde arriba: su diagonal, en rojo, es el doble de la altura del capitel, y sus lados se curvan hacia adentro un noveno."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

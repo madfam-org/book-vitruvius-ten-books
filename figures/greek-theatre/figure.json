@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "greek-theatre",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/304",
+  "minHeightPx": 477,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 4,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "whole-plan",
+      "label": {
+        "en": "The Greek theatre: three squares, and three centres for the orchestra.",
+        "es-MX": "El teatro griego: tres cuadrados, y tres centros para la orquesta."
+      },
+      "params": {},
+      "file": "plates/whole-plan.svg",
+      "format": "svg"
+    },
+    {
+      "id": "three-centres",
+      "label": {
+        "en": "From E and F two arcs open the orchestra toward the stage.",
+        "es-MX": "Desde E y F dos arcos abren la orquesta hacia el tablado."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/three-centres.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan is made in five steps, with the stage at the top. In the circle stand three squares. The side AB nearest the scaena gives the edge of the stage, and a parallel that touches the circle, CD, the front of the scaena. Then the compasses are set at E and at F, the ends of the breadth, and draw two flatter arcs up to G and H. So the orchestra is wider and the stage less deep than among the Romans.",
+      "es-MX": "La planta se hace en cinco pasos, con la escena arriba. En el círculo hay tres cuadrados. El lado AB más cercano a la scaena da el borde del tablado, y una paralela que toca el círculo, CD, el frente de la scaena. Luego se pone el compás en E y en F, los extremos del ancho, y se trazan dos arcos más tendidos hasta G y H. Así la orquesta es más ancha y el tablado menos profundo que entre los romanos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

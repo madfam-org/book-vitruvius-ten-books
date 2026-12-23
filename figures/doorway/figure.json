@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "doorway",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/300",
+  "minHeightPx": 518,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 18,
+      "max": 45,
+      "default": 28,
+      "step": 1
+    },
+    "style": {
+      "type": "enum",
+      "values": [
+        "doric",
+        "ionic"
+      ],
+      "default": "doric"
+    }
+  },
+  "plates": [
+    {
+      "id": "doric",
+      "label": {
+        "en": "A Doric doorway under a ceiling of 28 feet.",
+        "es-MX": "Una puerta dórica bajo un techo de 28 pies."
+      },
+      "params": {},
+      "file": "plates/doric.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ionic",
+      "label": {
+        "en": "An Ionic doorway is narrower, and has brackets at the sides.",
+        "es-MX": "Una puerta jónica es más angosta y tiene ménsulas a los lados."
+      },
+      "params": {
+        "style": "ionic"
+      },
+      "file": "plates/ionic.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The height from floor to ceiling is divided into three and a half parts, and the opening of the door takes two and a half. A Doric door is five and a half twelfths of its height in breadth, an Ionic one two fifths. The top is made a little narrower, but less so as doors grow higher, and the highest have upright sides. For the Ionic door he makes the jamb a fourteenth of the height. He gives none for the Doric, and we use the same.",
+      "es-MX": "La altura del piso al techo se divide en tres partes y media, y el vano de la puerta toma dos y media. Una puerta dórica tiene de ancho cinco doceavos y medio de su altura; una jónica, dos quintos. Arriba se hace un poco más angosta, pero menos cuanto más alta es la puerta, y las más altas tienen los lados a plomo. En la puerta jónica la jamba es un catorceavo de la altura. Para la dórica no da medida, y usamos la misma."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

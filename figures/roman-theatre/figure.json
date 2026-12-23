@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "roman-theatre",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/304",
+  "minHeightPx": 477,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 4,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "whole-plan",
+      "label": {
+        "en": "The Roman theatre: twelve angles place the stage, the doors and the steps.",
+        "es-MX": "El teatro romano: doce ángulos sitúan el tablado, las puertas y las escaleras."
+      },
+      "params": {},
+      "file": "plates/whole-plan.svg",
+      "format": "svg"
+    },
+    {
+      "id": "four-triangles",
+      "label": {
+        "en": "Four triangles in a circle mark twelve points.",
+        "es-MX": "Cuatro triángulos en un círculo marcan doce puntos."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/four-triangles.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan is made in five steps, with the stage at the top. A circle; four equal-sided triangles in it, which mark twelve points; the side AB nearest the scaena, and the parallel CD through the centre, with the stage between them; the wall of the scaena with three doors opposite K, L and M, and two turning triangles for the scenery; last the seats, with steps at the seven points C, E, F, G, H, I, D.",
+      "es-MX": "La planta se hace en cinco pasos, con la escena arriba. Un círculo; en él cuatro triángulos equiláteros, que marcan doce puntos; el lado AB más cercano a la scaena, y la paralela CD por el centro, con el tablado entre las dos; el muro de la scaena con tres puertas frente a K, L y M, y dos triángulos giratorios para los decorados; al final los asientos, con escaleras en los siete puntos C, E, F, G, H, I, D."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

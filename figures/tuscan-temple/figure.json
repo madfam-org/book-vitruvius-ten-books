@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "tuscan-temple",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/300",
+  "minHeightPx": 472,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "plan": {
+      "type": "enum",
+      "values": [
+        "cells",
+        "wings"
+      ],
+      "default": "cells"
+    }
+  },
+  "plates": [
+    {
+      "id": "three-cells",
+      "label": {
+        "en": "The Tuscan temple: three cells behind, two rows of columns in front.",
+        "es-MX": "El templo toscano: tres celdas atrás y dos filas de columnas al frente."
+      },
+      "params": {},
+      "file": "plates/three-cells.svg",
+      "format": "svg"
+    },
+    {
+      "id": "wings",
+      "label": {
+        "en": "The same with one cell and two open wings.",
+        "es-MX": "El mismo con una celda y dos alas abiertas."
+      },
+      "params": {
+        "plan": "wings"
+      },
+      "file": "plates/wings.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan of a Tuscan temple with its front below. The length is six parts and the width five. The inner half is for the cells: the width is cut into ten, and the middle cell takes four, the others three each. In the front half stand two rows of four columns, in line with the walls. A column is a third of the width high, and seven times its own thickness.",
+      "es-MX": "La planta de un templo toscano con el frente abajo. El largo tiene seis partes y el ancho cinco. La mitad interior es para las celdas: el ancho se corta en diez, y la celda central toma cuatro y las otras tres cada una. En la mitad del frente hay dos filas de cuatro columnas, en línea con los muros. La columna mide de alto un tercio del ancho, siete veces su grueso."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

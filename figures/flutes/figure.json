@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "flutes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/220",
+  "minHeightPx": 421,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 15,
+      "max": 75,
+      "default": 40,
+      "step": 1
+    },
+    "order": {
+      "type": "enum",
+      "values": [
+        "ionic",
+        "doric"
+      ],
+      "default": "ionic"
+    }
+  },
+  "plates": [
+    {
+      "id": "ionic",
+      "label": {
+        "en": "Ionic: 24 flutes, each a half circle, in which a carpenter’s square can turn.",
+        "es-MX": "Jónica: 24 estrías, cada una medio círculo, en que puede girar una escuadra."
+      },
+      "params": {},
+      "file": "plates/ionic.svg",
+      "format": "svg"
+    },
+    {
+      "id": "doric",
+      "label": {
+        "en": "Doric: 20 flutes, each drawn from the middle of a square.",
+        "es-MX": "Dórica: 20 estrías, cada una trazada desde el centro de un cuadrado."
+      },
+      "params": {
+        "order": "doric"
+      },
+      "file": "plates/doric.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left, a column cut across. At the right, one flute enlarged. An Ionic column has twenty-four flutes with a flat fillet between them, and each is a half circle, so a carpenter’s square turned in it always touches both edges and the bottom. A Doric column has twenty, which meet in sharp edges. Their shallow hollow is drawn from the middle of a square that stands on the flute.",
+      "es-MX": "A la izquierda, una columna cortada de través. A la derecha, una estría ampliada. La columna jónica tiene veinticuatro estrías con un filete plano entre ellas, y cada una es medio círculo, así que la escuadra del carpintero, al girar dentro, toca siempre los dos bordes y el fondo. La dórica tiene veinte, que se juntan en aristas. Su hueco poco profundo se traza desde el centro de un cuadrado levantado sobre la estría."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

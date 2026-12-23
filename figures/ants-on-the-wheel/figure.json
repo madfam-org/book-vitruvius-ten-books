@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ants-on-the-wheel",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/292",
+  "minHeightPx": 508,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "walk": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 40,
+      "step": 1
+    },
+    "turn": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "seven-ants",
+      "label": {
+        "en": "Seven ants that walk equally fast: the innermost is round first.",
+        "es-MX": "Siete hormigas que caminan igual de rápido: la de adentro da la vuelta primero."
+      },
+      "params": {},
+      "file": "plates/seven-ants.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A potter’s wheel from above, with seven channels round its centre and an ant in each. All walk equally fast. The one nearest the centre has the shortest way and is round first; the outermost takes longest. So, he says, the Moon goes through the signs in a month and Saturn in nearly thirty years. A check box turns the wheel the other way, as the heaven turns every day, and carries the ants back with it.",
+      "es-MX": "Un torno de alfarero desde arriba, con siete canales en torno al centro y una hormiga en cada uno. Todas caminan igual de rápido. La más cercana al centro tiene el camino más corto y da la vuelta primero; la de afuera es la que más tarda. Así, dice él, la Luna recorre los signos en un mes y Saturno en casi treinta años. Una casilla hace girar el torno al revés, como gira el cielo cada día, y se lleva a las hormigas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

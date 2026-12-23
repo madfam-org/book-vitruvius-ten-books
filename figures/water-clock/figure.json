@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-clock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/292",
+  "minHeightPx": 508,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "month": {
+      "type": "number",
+      "min": 1,
+      "max": 12,
+      "default": 6,
+      "step": 1
+    },
+    "time": {
+      "type": "number",
+      "min": 0,
+      "max": 150,
+      "default": 60,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "june",
+      "label": {
+        "en": "In June the hours of the day are long, and the rod climbs slowly past them.",
+        "es-MX": "En junio las horas del día son largas, y la vara las recorre despacio."
+      },
+      "params": {},
+      "file": "plates/june.svg",
+      "format": "svg"
+    },
+    {
+      "id": "december",
+      "label": {
+        "en": "In December the hours of the day are short.",
+        "es-MX": "En diciembre las horas del día son cortas."
+      },
+      "params": {
+        "month": 12
+      },
+      "file": "plates/december.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Water runs evenly from a cistern into a vessel and lifts a float, the “cork”. A toothed bar on it turns a wheel, and a little figure rises and points with its rod at a column. The Romans divided every day, long or short, into twelve hours, so the hour lines lie farther apart in summer than in winter. The column is turned each month until the right part faces the rod. Here it is shown unrolled, reckoned for Rome.",
+      "es-MX": "El agua corre pareja de una cisterna a un vaso y levanta un flotador, el «corcho». Una barra dentada sobre él hace girar una rueda, y una figurita sube y señala con su vara una columna. Los romanos dividían cada día, largo o corto, en doce horas, así que las líneas de las horas están más separadas en verano que en invierno. La columna se gira cada mes hasta que la parte debida mira a la vara. Aquí se muestra desenrollada, calculada para Roma."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

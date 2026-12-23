@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "doric-front",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/232",
+  "minHeightPx": 482,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "diastyle",
+        "systyle"
+      ],
+      "default": "diastyle"
+    },
+    "cols": {
+      "type": "enum",
+      "values": [
+        "4",
+        "6"
+      ],
+      "default": "6"
+    },
+    "edge": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "six-diastyle",
+      "label": {
+        "en": "Six columns widely spaced: a front of 42 modules.",
+        "es-MX": "Seis columnas muy separadas: un frente de 42 módulos."
+      },
+      "params": {},
+      "file": "plates/six-diastyle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "four-systyle",
+      "label": {
+        "en": "Four columns closer together: a front of 19½ modules.",
+        "es-MX": "Cuatro columnas más juntas: un frente de 19½ módulos."
+      },
+      "params": {
+        "kind": "systyle",
+        "cols": "4"
+      },
+      "file": "plates/four-systyle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "corner-triglyph",
+      "label": {
+        "en": "With triglyphs at the very corners the metopes beside them are too broad.",
+        "es-MX": "Con triglifos en las esquinas mismas, las metopas de al lado quedan demasiado anchas."
+      },
+      "params": {
+        "edge": true
+      },
+      "file": "plates/corner-triglyph.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The front of a Doric temple. Its breadth is divided into a set number of modules: 42 for six columns widely spaced, 27 for four; 29½ and 19½ when they stand closer. A column is two modules thick and fourteen high. A triglyph stands over each column, and others between. If the last triglyph is moved out to the very corner, as Greek builders did, the metope beside it becomes too broad, which is the fault he wants to avoid.",
+      "es-MX": "El frente de un templo dórico. Su anchura se divide en un número fijo de módulos: 42 para seis columnas muy separadas, 27 para cuatro; 29½ y 19½ cuando están más juntas. Una columna tiene dos módulos de grueso y catorce de alto. Hay un triglifo sobre cada columna, y otros en medio. Si el último triglifo se lleva hasta la esquina misma, como hacían los griegos, la metopa de al lado queda demasiado ancha, que es el defecto que él quiere evitar."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

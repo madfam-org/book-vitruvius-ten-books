@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ionic-capital",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/240",
+  "minHeightPx": 400,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "high": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "front",
+      "label": {
+        "en": "The Ionic capital: nine and a half parts high, eight of them for the volutes.",
+        "es-MX": "El capitel jónico: nueve partes y media de alto, ocho de ellas para las volutas."
+      },
+      "params": {},
+      "file": "plates/front.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The Ionic capital from the front. The abacus is a little broader than the foot of the column. The height of the capital is half that breadth and is divided into nine and a half parts: one and a half for the abacus, eight for the volutes that hang down on both sides. The red dots are their eyes. For columns higher than twenty-five feet the abacus is made broader still.",
+      "es-MX": "El capitel jónico visto de frente. El ábaco es un poco más ancho que el pie de la columna. La altura del capitel es la mitad de esa anchura y se divide en nueve partes y media: una y media para el ábaco y ocho para las volutas que cuelgan a los dos lados. Los puntos rojos son sus ojos. En columnas de más de veinticinco pies el ábaco se hace aún más ancho."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

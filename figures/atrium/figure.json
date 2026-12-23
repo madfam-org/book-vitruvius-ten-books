@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "atrium",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 479,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "long": {
+      "type": "number",
+      "min": 30,
+      "max": 100,
+      "default": 48,
+      "step": 1
+    },
+    "kind": {
+      "type": "enum",
+      "values": [
+        "five",
+        "three",
+        "root"
+      ],
+      "default": "three"
+    }
+  },
+  "plates": [
+    {
+      "id": "two-thirds",
+      "label": {
+        "en": "An atrium two parts wide and three long, with alae and tablinum.",
+        "es-MX": "Un atrio de dos partes de ancho por tres de largo, con alas y tablino."
+      },
+      "params": {},
+      "file": "plates/two-thirds.svg",
+      "format": "svg"
+    },
+    {
+      "id": "diagonal",
+      "label": {
+        "en": "The third class: the length is the diagonal of a square.",
+        "es-MX": "La tercera clase: el largo es la diagonal de un cuadrado."
+      },
+      "params": {
+        "kind": "root",
+        "long": 60
+      },
+      "file": "plates/diagonal.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan of an atrium, with the street at the left. The blue square is the opening in the roof, toward which the four slopes of the roof lead the rain. There are three classes of width: three parts of five, two parts of three, or a square whose diagonal is the length. The alae at both sides and the tablinum at the end take a smaller share as the house grows. Where his classes leave a gap we use the nearest one. The table gives all the sizes in feet.",
+      "es-MX": "La planta de un atrio, con la calle a la izquierda. El cuadro azul es la abertura del techo, hacia la que las cuatro vertientes llevan la lluvia. Hay tres clases de anchura: tres partes de cinco, dos de tres, o un cuadrado cuya diagonal es el largo. Las alas a los dos lados y el tablino al fondo toman una parte menor cuanto más crece la casa. Donde sus clases dejan un hueco usamos la más cercana. La tabla da todas las medidas en pies."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

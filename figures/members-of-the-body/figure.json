@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "members-of-the-body",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/306",
+  "minHeightPx": 479,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "part": {
+      "type": "enum",
+      "values": [
+        "face",
+        "hand",
+        "head",
+        "chest",
+        "crown",
+        "foot",
+        "forearm",
+        "breast"
+      ],
+      "default": "face"
+    }
+  },
+  "plates": [
+    {
+      "id": "the-face",
+      "label": {
+        "en": "The face is a tenth part of the height.",
+        "es-MX": "El rostro es la décima parte de la estatura."
+      },
+      "params": {},
+      "file": "plates/the-face.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-foot",
+      "label": {
+        "en": "The foot is a sixth part of the height.",
+        "es-MX": "El pie es la sexta parte de la estatura."
+      },
+      "params": {
+        "part": "foot"
+      },
+      "file": "plates/the-foot.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-forearm",
+      "label": {
+        "en": "The forearm, with the hand, is a fourth part of the height.",
+        "es-MX": "El antebrazo, con la mano, es la cuarta parte de la estatura."
+      },
+      "params": {
+        "part": "forearm"
+      },
+      "file": "plates/the-forearm.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A standing man, with a scale of equal parts beside him. The chosen member is drawn in red. The face and the hand are each a tenth of the height, the head an eighth, the foot a sixth, the forearm and the breadth of the breast a fourth. The scale shows how many times that member goes into the whole.",
+      "es-MX": "Un hombre de pie, con una escala de partes iguales a su lado. El miembro elegido está en rojo. El rostro y la mano son cada uno un décimo de la estatura; la cabeza, un octavo; el pie, un sexto; el antebrazo y el ancho del pecho, un cuarto. La escala muestra cuántas veces cabe ese miembro en el total."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

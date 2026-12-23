@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "bases",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/242",
+  "minHeightPx": 402,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "attic",
+        "ionic"
+      ],
+      "default": "attic"
+    }
+  },
+  "plates": [
+    {
+      "id": "attic",
+      "label": {
+        "en": "The Attic base: plinth, round, hollow and a smaller round.",
+        "es-MX": "La basa ática: plinto, bocel, media caña y un bocel menor."
+      },
+      "params": {},
+      "file": "plates/attic.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ionic",
+      "label": {
+        "en": "The Ionic base: plinth, two hollows and one large round.",
+        "es-MX": "La basa jónica: plinto, dos medias cañas y un bocel grande."
+      },
+      "params": {
+        "kind": "ionic"
+      },
+      "file": "plates/ionic.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The base of a column from the side. Both kinds are half as high as the column is thick, and a square plinth takes one third of that height. Above the plinth the Attic base has a round, a hollow and a smaller round. The Ionic has two equal hollows and one large round at the top.",
+      "es-MX": "La basa de una columna vista de lado. Las dos clases miden de alto la mitad del grueso de la columna, y un plinto cuadrado ocupa la tercera parte de esa altura. Sobre el plinto, la basa ática tiene un bocel, una media caña y un bocel menor. La jónica tiene dos medias cañas iguales y un bocel grande arriba."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

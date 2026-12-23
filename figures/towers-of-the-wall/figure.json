@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "towers-of-the-wall",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "376/262",
+  "minHeightPx": 469,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "gap": {
+      "type": "number",
+      "min": 0.5,
+      "max": 1.6,
+      "default": 0.9,
+      "step": 0.05
+    },
+    "road": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "plates": [
+    {
+      "id": "within-a-bowshot",
+      "label": {
+        "en": "Each tower covers the foot of its neighbours.",
+        "es-MX": "Cada torre cubre el pie de sus vecinas."
+      },
+      "params": {},
+      "file": "plates/within-a-bowshot.svg",
+      "format": "svg"
+    },
+    {
+      "id": "too-far-apart",
+      "label": {
+        "en": "Towers too far apart: at the foot of each one an attacker is safe from the others.",
+        "es-MX": "Torres demasiado separadas: al pie de cada una el atacante está a salvo de las demás."
+      },
+      "params": {
+        "gap": 1.5,
+        "road": false
+      },
+      "file": "plates/too-far-apart.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A city wall seen from above, with the town behind it and the enemy in front. Round towers stand out from the wall. A dotted half circle round each one shows how far its missiles carry. When the towers are less than a bowshot apart, each is covered by its neighbours. Behind each tower the wall is broken off, and only loose planks lead across. The road comes to the gate from the right to the left, so that the side without a shield is next to the wall.",
+      "es-MX": "La muralla de una ciudad vista desde arriba, con la ciudad detrás y el enemigo delante. Torres redondas sobresalen de la muralla. Un medio círculo punteado alrededor de cada una muestra hasta dónde llegan sus proyectiles. Cuando las torres están a menos de un tiro de flecha, cada una queda cubierta por sus vecinas. Detrás de cada torre la muralla se interrumpe, y sólo la cruzan tablones sueltos. El camino llega a la puerta de derecha a izquierda, para que el costado sin escudo quede junto a la muralla."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

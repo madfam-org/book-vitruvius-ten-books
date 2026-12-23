@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-mill",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/316",
+  "minHeightPx": 537,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 200,
+      "default": 30,
+      "step": 1
+    },
+    "small": {
+      "type": "enum",
+      "values": [
+        "8",
+        "10",
+        "16"
+      ],
+      "default": "10"
+    }
+  },
+  "plates": [
+    {
+      "id": "ten-teeth",
+      "label": {
+        "en": "Forty teeth against ten: four turns of the stone to one of the wheel.",
+        "es-MX": "Cuarenta dientes contra diez: cuatro vueltas de la piedra por una de la rueda."
+      },
+      "params": {},
+      "file": "plates/ten-teeth.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A mill cut open, seen from the bank. The river pushes the floats of a wheel seen edge on. At the other end of its axle stands a large drum with teeth. They catch the teeth of a smaller drum that lies flat, and its upright shaft turns the upper millstone under a hopper of corn. Because the small drum has fewer teeth it goes round oftener. One tooth of each is red. He gives no number of teeth: these are our own.",
+      "es-MX": "Un molino abierto, visto desde la orilla. El río empuja las paletas de una rueda vista de canto. En el otro extremo del eje hay un tambor grande con dientes. Estos mueven los de un tambor más pequeño, acostado, y su eje vertical hace girar la piedra de arriba bajo una tolva de grano. Como el tambor pequeño tiene menos dientes, da más vueltas. Un diente de cada uno está en rojo. Él no dice cuántos dientes: éstos son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

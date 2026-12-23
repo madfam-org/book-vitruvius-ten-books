@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "kinds-of-temple",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/250",
+  "minHeightPx": 412,
+  "maxPayloadKb": 80,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "antis",
+        "prostyle",
+        "amphiprostyle",
+        "peripteral",
+        "pseudodipteral",
+        "dipteral",
+        "hypaethral"
+      ],
+      "default": "peripteral"
+    }
+  },
+  "plates": [
+    {
+      "id": "peripteral",
+      "label": {
+        "en": "Peripteral: six columns in front, eleven on each side.",
+        "es-MX": "Períptero: seis columnas al frente y once en cada lado."
+      },
+      "params": {},
+      "file": "plates/peripteral.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-antis",
+      "label": {
+        "en": "In antis: two columns between the antae.",
+        "es-MX": "In antis: dos columnas entre las antas."
+      },
+      "params": {
+        "kind": "antis"
+      },
+      "file": "plates/in-antis.svg",
+      "format": "svg"
+    },
+    {
+      "id": "prostyle",
+      "label": {
+        "en": "Prostyle: a row of columns before the antae.",
+        "es-MX": "Próstilo: una fila de columnas delante de las antas."
+      },
+      "params": {
+        "kind": "prostyle"
+      },
+      "file": "plates/prostyle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "pseudodipteral",
+      "label": {
+        "en": "Pseudodipteral: the inner row is left out.",
+        "es-MX": "Seudodíptero: se omite la fila interior."
+      },
+      "params": {
+        "kind": "pseudodipteral"
+      },
+      "file": "plates/pseudodipteral.svg",
+      "format": "svg"
+    },
+    {
+      "id": "dipteral",
+      "label": {
+        "en": "Dipteral: two rows of columns all round.",
+        "es-MX": "Díptero: dos filas de columnas alrededor."
+      },
+      "params": {
+        "kind": "dipteral"
+      },
+      "file": "plates/dipteral.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hypaethral",
+      "label": {
+        "en": "Hypaethral: ten in front, and an open middle with columns.",
+        "es-MX": "Hípetro: diez al frente, y un centro abierto con columnas."
+      },
+      "params": {
+        "kind": "hypaethral"
+      },
+      "file": "plates/hypaethral.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan of a temple, with its front at the left. The walls are black and the columns are red dots. From the simplest to the greatest: two columns between the ends of the side walls; a row across the front; a row at both ends; one ring of columns; a ring set two spaces off the walls; two rings; and two rings with columns also inside, round a middle that is open to the sky.",
+      "es-MX": "La planta de un templo, con su frente a la izquierda. Los muros están en negro y las columnas son puntos rojos. Del más sencillo al mayor: dos columnas entre los extremos de los muros laterales; una fila al frente; una fila en cada extremo; un anillo de columnas; un anillo a dos intervalos de los muros; dos anillos; y dos anillos con columnas también adentro, en torno a un centro abierto al cielo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

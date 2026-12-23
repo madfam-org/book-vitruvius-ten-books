@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "round-temple",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 433,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "peripteral",
+        "monopteral"
+      ],
+      "default": "peripteral"
+    }
+  },
+  "plates": [
+    {
+      "id": "peripteral",
+      "label": {
+        "en": "A round temple with a cella inside its ring of columns.",
+        "es-MX": "Un templo redondo con una cela dentro de su anillo de columnas."
+      },
+      "params": {},
+      "file": "plates/peripteral.svg",
+      "format": "svg"
+    },
+    {
+      "id": "monopteral",
+      "label": {
+        "en": "A round temple of columns only, on a raised platform.",
+        "es-MX": "Un templo redondo sólo de columnas, sobre un zócalo."
+      },
+      "params": {
+        "kind": "monopteral"
+      },
+      "file": "plates/monopteral.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A round temple from the side, and its plan. The peripteral kind has a round cella inside its ring of columns. The wall of the cella is a fifth of the breadth in from the edge, and we take it as thick as a column; then a column is half as high as the platform is broad. The monopteral kind has columns only, as high as the platform is broad, on a raised platform with steps. He does not say how many columns; we draw eighteen and twelve.",
+      "es-MX": "Un templo redondo visto de lado, y su planta. El períptero tiene una cela redonda dentro de su anillo de columnas. El muro de la cela está a un quinto de la anchura desde el borde, y lo tomamos tan grueso como una columna; entonces la columna mide de alto la mitad de la anchura de la plataforma. El monóptero sólo tiene columnas, tan altas como ancha es la plataforma, sobre un zócalo con gradas. Él no dice cuántas columnas; dibujamos dieciocho y doce."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

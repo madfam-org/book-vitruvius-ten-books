@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "doubling-the-square",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/276",
+  "minHeightPx": 443,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 3,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "doubled",
+      "label": {
+        "en": "The square on the diagonal holds four of the triangles, twice the first square.",
+        "es-MX": "El cuadrado sobre la diagonal contiene cuatro de los triángulos, el doble del primero."
+      },
+      "params": {},
+      "file": "plates/doubled.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Below stands a square of ten feet by ten. Its diagonal, in red, cuts it into two triangles of fifty square feet each. On the diagonal another square is drawn. Four triangles like the first fill it, so it has two hundred square feet. No whole number of feet gives the side of that square, and no fraction either.",
+      "es-MX": "Abajo hay un cuadrado de diez pies por diez. Su diagonal, en rojo, lo corta en dos triángulos de cincuenta pies cuadrados cada uno. Sobre la diagonal se traza otro cuadrado. Lo llenan cuatro triángulos como el primero, así que tiene doscientos pies cuadrados. Ningún número entero de pies da el lado de ese cuadrado, ni tampoco una fracción."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "basilica-at-fano",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/306",
+  "minHeightPx": 479,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "all": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "plan",
+      "label": {
+        "en": "The basilica at Fano: two columns are left out before the temple of Augustus.",
+        "es-MX": "La basílica de Fano: se omiten dos columnas ante el templo de Augusto."
+      },
+      "params": {},
+      "file": "plates/plan.svg",
+      "format": "svg"
+    },
+    {
+      "id": "two-more",
+      "label": {
+        "en": "With the two columns put back, the temple would be hidden.",
+        "es-MX": "Con las dos columnas repuestas, el templo quedaría tapado."
+      },
+      "params": {
+        "all": true
+      },
+      "file": "plates/two-more.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan of the basilica at Fano, with the forum below. Red dots are the columns round the main roof: eight toward the forum, four at each end and six on the side of the temple. There the two middle ones are left out, so that nothing hides the temple of Augustus and the curved tribunal in it. All the sizes are those that he gives. A check box puts the two columns back.",
+      "es-MX": "La planta de la basílica de Fano, con el foro abajo. Los puntos rojos son las columnas en torno al techo principal: ocho hacia el foro, cuatro en cada extremo y seis del lado del templo. Ahí se omiten las dos de en medio, para que nada tape el templo de Augusto y el tribunal curvo que tiene dentro. Todas las medidas son las que él da. Una casilla repone las dos columnas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

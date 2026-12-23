@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "retaining-wall",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/292",
+  "minHeightPx": 508,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 8,
+      "max": 16,
+      "default": 12,
+      "step": 1
+    },
+    "tie": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "plates": [
+    {
+      "id": "tied",
+      "label": {
+        "en": "A wall against earth: buttresses outside, teeth and diagonals inside.",
+        "es-MX": "Un muro contra la tierra: contrafuertes afuera, dientes y diagonales adentro."
+      },
+      "params": {},
+      "file": "plates/tied.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The corner of a substructure that holds back earth, from above, and beside it the wall cut across. In winter the earth takes up rain, grows heavier and thrusts. Outside stand buttresses, as far apart as the wall is high, and broader at the foot. Inside, a row of teeth runs into the earth for the same length. At the corner a diagonal ties the two walls, and a second goes from its middle to the angle. He gives no figure for the thickness; we draw a fifth of the height.",
+      "es-MX": "La esquina de un muro que contiene tierra, desde arriba, y al lado el muro cortado. En invierno la tierra absorbe la lluvia, pesa más y empuja. Afuera hay contrafuertes, separados tanto como alto es el muro, y más anchos al pie. Adentro, una fila de dientes entra en la tierra el mismo largo. En la esquina una diagonal une los dos muros, y otra va de su centro al ángulo. Él no da medida para el grueso; dibujamos un quinto de la altura."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

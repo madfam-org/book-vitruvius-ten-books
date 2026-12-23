@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-screw",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/304",
+  "minHeightPx": 615,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 20,
+      "step": 1
+    },
+    "feet": {
+      "type": "number",
+      "min": 8,
+      "max": 32,
+      "default": 16,
+      "step": 4
+    },
+    "point": {
+      "type": "number",
+      "min": 0,
+      "max": 8,
+      "default": 8,
+      "step": 1
+    },
+    "show": {
+      "type": "enum",
+      "values": [
+        "set",
+        "ruled"
+      ],
+      "default": "set"
+    }
+  },
+  "plates": [
+    {
+      "id": "set-up",
+      "label": {
+        "en": "The screw set up by the triangle of three, four and five.",
+        "es-MX": "El tornillo colocado según el triángulo de tres, cuatro y cinco."
+      },
+      "params": {},
+      "file": "plates/set-up.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ruled",
+      "label": {
+        "en": "The beam ruled out, and one withe laid across its squares.",
+        "es-MX": "El madero trazado y una vara tendida sobre sus cuadros."
+      },
+      "params": {
+        "show": "ruled"
+      },
+      "file": "plates/ruled.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "First the screw set up. Its length is five parts, its head stands three parts high, and its foot is four parts back: the right-angled triangle of Pythagoras. Eight coils wind round a beam, one of them red, and carry small pools of water upward as it turns. Then the ruling: the skin of the beam unrolled, with eight lines along it and circles as far apart, and the withe laid from corner to corner. By his rule the finished screw is twice as thick as its beam, and each withe goes round about five times, whatever the length.",
+      "es-MX": "Primero, el tornillo ya colocado. Su largo es de cinco partes, su cabeza está a tres partes de altura y su pie a cuatro de distancia: el triángulo rectángulo de Pitágoras. Ocho espiras rodean un madero, una de ellas en rojo, y suben pequeños charcos de agua al girar. Después, el trazo: la piel del madero desenrollada, con ocho líneas a lo largo y círculos a la misma distancia, y la vara tendida de esquina a esquina. Según su regla el tornillo terminado es dos veces más grueso que su madero, y cada vara da unas cinco vueltas, sea cual sea el largo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

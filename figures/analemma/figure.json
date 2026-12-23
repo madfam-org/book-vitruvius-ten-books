@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "analemma",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 479,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 6,
+      "default": 6,
+      "step": 1
+    },
+    "place": {
+      "type": "enum",
+      "values": [
+        "rome",
+        "athens",
+        "rhodes",
+        "tarentum",
+        "alexandria"
+      ],
+      "default": "rome"
+    }
+  },
+  "plates": [
+    {
+      "id": "rome",
+      "label": {
+        "en": "The analemma for Rome, where the shadow is eight ninths of the gnomon.",
+        "es-MX": "El analema para Roma, donde la sombra es ocho novenos del gnomon."
+      },
+      "params": {},
+      "file": "plates/rome.svg",
+      "format": "svg"
+    },
+    {
+      "id": "equinox",
+      "label": {
+        "en": "The gnomon AB, its shadow BC at the equinox, the meridian and the horizon.",
+        "es-MX": "El gnomon AB, su sombra BC en el equinoccio, el meridiano y el horizonte."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/equinox.svg",
+      "format": "svg"
+    },
+    {
+      "id": "rays",
+      "label": {
+        "en": "The rays of winter and summer lie a fifteenth of the circle from that of the equinox.",
+        "es-MX": "Los rayos de invierno y verano están a un quinceavo de círculo del rayo del equinoccio."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/rays.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The upright AB is the gnomon on level ground, and BC its noon shadow at the equinox. A circle about A is the meridian, seen from the side; EI is the horizon. The rays of the winter and the summer solstice, blue and red, lie a fifteenth of the circle to either side of the ray of the equinox. GL and HK are the summer and the winter path of the sun, seen from the edge, and the half circles on them show those paths laid flat. The horizon divides them at S and V into day and night. The green circle is that of the months. Each place has its own shadow, and the latitude follows from it.",
+      "es-MX": "La vertical AB es el gnomon sobre el suelo a nivel, y BC su sombra a mediodía en el equinoccio. Un círculo en torno a A es el meridiano, visto de lado; EI es el horizonte. Los rayos de los solsticios de invierno y de verano, azul y rojo, están a un quinceavo del círculo a cada lado del rayo del equinoccio. GL y HK son los caminos del sol en verano y en invierno, vistos de canto, y los medios círculos sobre ellos los muestran abatidos. El horizonte los divide en S y V en día y noche. El círculo verde es el de los meses. Cada lugar tiene su sombra, y de ella resulta la latitud."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

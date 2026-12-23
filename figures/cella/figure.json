@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cella",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 395,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "wide": {
+      "type": "number",
+      "min": 12,
+      "max": 60,
+      "default": 30,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "thirty-feet",
+      "label": {
+        "en": "A temple thirty feet wide: two columns between the antae.",
+        "es-MX": "Un templo de treinta pies de ancho: dos columnas entre las antas."
+      },
+      "params": {},
+      "file": "plates/thirty-feet.svg",
+      "format": "svg"
+    },
+    {
+      "id": "fifty-feet",
+      "label": {
+        "en": "Fifty feet wide: two more columns inside.",
+        "es-MX": "Cincuenta pies de ancho: dos columnas más adentro."
+      },
+      "params": {
+        "wide": 50
+      },
+      "file": "plates/fifty-feet.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The plan of a temple without its outer columns. The length is twice the width. The cella takes one and a quarter widths, with the wall of the door; the pronaos in front keeps the other three quarters. When the temple is more than twenty feet wide, two columns stand in the opening. Above forty feet, two more stand behind them.",
+      "es-MX": "La planta de un templo sin sus columnas exteriores. El largo es el doble del ancho. La cela toma un ancho y cuarto, con el muro de la puerta; el pronaos, al frente, conserva los otros tres cuartos. Si el templo tiene más de veinte pies de ancho, dos columnas se levantan en la abertura. Con más de cuarenta pies, otras dos se levantan detrás."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

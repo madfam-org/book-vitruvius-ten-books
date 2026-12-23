@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "crown-of-hiero",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/240",
+  "minHeightPx": 400,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "part": {
+      "type": "number",
+      "min": 0,
+      "max": 50,
+      "default": 25,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "a-quarter-silver",
+      "label": {
+        "en": "A crown with a quarter of silver puts out more water than its weight in gold.",
+        "es-MX": "Una corona con una cuarta parte de plata hace salir más agua que su peso en oro."
+      },
+      "params": {},
+      "file": "plates/a-quarter-silver.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three vessels filled to the brim. In the first lies a mass of gold, in the last one of silver, and between them the crown; all three weigh the same. Below stands the water that has run out of each. Silver is lighter for its bulk, so it puts out most. If the crown is of pure gold it puts out as much as the gold, up to the red line. If there is silver in it, more. We reckon with the weights of gold and silver known today, 19.3 and 10.5 times that of water.",
+      "es-MX": "Tres vasijas llenas hasta el borde. En la primera hay una masa de oro, en la última una de plata, y entre ellas la corona; las tres pesan lo mismo. Abajo está el agua que salió de cada una. La plata pesa menos para su tamaño, así que hace salir más. Si la corona es de oro puro, hace salir tanta como el oro, hasta la línea roja. Si tiene plata, más. Calculamos con los pesos del oro y de la plata que hoy se conocen, 19.3 y 10.5 veces el del agua."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

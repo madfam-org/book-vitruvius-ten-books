@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "pump",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/356",
+  "minHeightPx": 539,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 12,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "at-work",
+      "label": {
+        "en": "One cylinder fills while the other sends its water up.",
+        "es-MX": "Un cilindro se llena mientras el otro manda su agua hacia arriba."
+      },
+      "params": {},
+      "file": "plates/at-work.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A bronze pump cut open. Two cylinders stand in the water with a piston in each, hung from one lever, so that one rises while the other falls. A rising piston draws water in through a valve in the floor. A falling one shuts that valve and drives the water along a pipe into the vessel between them, where a second valve keeps it from coming back. The cowl over the vessel gathers the water and sends it up the pipe he calls the trumpet. Valves are red. The lever and the sizes are our own.",
+      "es-MX": "Una bomba de bronce abierta. Dos cilindros están en el agua, cada uno con su émbolo, colgados de una misma palanca: uno sube mientras el otro baja. El que sube hace entrar agua por una válvula del fondo. El que baja la cierra y empuja el agua por un tubo hasta el vaso que está entre los dos, donde otra válvula impide que regrese. La campana que cubre el vaso junta el agua y la manda por el tubo que él llama trompeta. Las válvulas son rojas. La palanca y los tamaños son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

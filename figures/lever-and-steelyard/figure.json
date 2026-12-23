@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "lever-and-steelyard",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/250",
+  "minHeightPx": 504,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "near": {
+      "type": "number",
+      "min": 1,
+      "max": 5,
+      "default": 2,
+      "step": 0.5
+    },
+    "out": {
+      "type": "number",
+      "min": 1,
+      "max": 12,
+      "default": 8,
+      "step": 0.5
+    },
+    "way": {
+      "type": "enum",
+      "values": [
+        "down",
+        "up",
+        "steelyard"
+      ],
+      "default": "down"
+    }
+  },
+  "plates": [
+    {
+      "id": "pressed-down",
+      "label": {
+        "en": "A lever pressed down on its fulcrum.",
+        "es-MX": "Una palanca que se empuja hacia abajo sobre su apoyo."
+      },
+      "params": {},
+      "file": "plates/pressed-down.svg",
+      "format": "svg"
+    },
+    {
+      "id": "heaved-up",
+      "label": {
+        "en": "A lever heaved up, with the ground as its fulcrum.",
+        "es-MX": "Una palanca que se empuja hacia arriba, con el suelo como apoyo."
+      },
+      "params": {
+        "way": "up"
+      },
+      "file": "plates/heaved-up.svg",
+      "format": "svg"
+    },
+    {
+      "id": "steelyard",
+      "label": {
+        "en": "A steelyard: ten pounds balance forty.",
+        "es-MX": "Una romana: diez libras equilibran cuarenta."
+      },
+      "params": {
+        "way": "steelyard"
+      },
+      "file": "plates/steelyard.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "First a ten-foot lever with its tongue under a weight of six hundred pounds. With the fulcrum two feet from the tongue, a hundred and fifty pounds at the head hold it. Moved farther under, the fulcrum asks for more. Then the same lever heaved up, with the ground as its fulcrum. By the numbers this asks for a little less, but a man cannot hang his own weight on it, which may be why he calls it harder. Last a steelyard, where a small counterpoise balances more the farther it is moved from the handle. The weights are our own.",
+      "es-MX": "Primero, una palanca de diez pies con la punta bajo un peso de seiscientas libras. Con el punto de apoyo a dos pies de la punta, lo sostienen ciento cincuenta libras en la cabeza. Si el apoyo se aleja de la punta, hace falta más. Después, la misma palanca empujada hacia arriba, con el suelo como apoyo. Por los números pide un poco menos, pero nadie puede colgar de ella su propio peso, y quizá por eso él la llama más difícil. Al final, una romana, donde un contrapeso pequeño equilibra más cuanto más se aleja del asa. Los pesos son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

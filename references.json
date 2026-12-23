@@ -1,0 +1,34 @@
+[
+  {
+    "id": "morgan-1914",
+    "type": "book",
+    "title": "The Ten Books on Architecture",
+    "author": [
+      {
+        "literal": "Vitruvius"
+      }
+    ],
+    "translator": [
+      {
+        "family": "Morgan",
+        "given": "Morris Hicky"
+      }
+    ],
+    "publisher": "Harvard University Press",
+    "publisher-place": "Cambridge",
+    "issued": {
+      "date-parts": [
+        [
+          1914
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gutenberg-20239",
+    "type": "webpage",
+    "title": "Ten Books on Architecture (transcription no. 20239)",
+    "publisher": "Project Gutenberg",
+    "URL": "https://www.gutenberg.org/ebooks/20239"
+  }
+]

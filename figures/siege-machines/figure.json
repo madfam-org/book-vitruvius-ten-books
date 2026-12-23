@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "siege-machines",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/330",
+  "minHeightPx": 508,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "machine": {
+      "type": "enum",
+      "values": [
+        "small",
+        "large",
+        "ram",
+        "ditch",
+        "hegetor",
+        "helepolis"
+      ],
+      "default": "large"
+    }
+  },
+  "plates": [
+    {
+      "id": "larger-tower",
+      "label": {
+        "en": "The larger tower of Diades: twenty stories of nine feet.",
+        "es-MX": "La torre mayor de Diades: veinte pisos de nueve pies."
+      },
+      "params": {},
+      "file": "plates/larger-tower.svg",
+      "format": "svg"
+    },
+    {
+      "id": "ram-tortoise",
+      "label": {
+        "en": "The ram under its roof, with a small tower above.",
+        "es-MX": "El ariete bajo su techo, con una torre pequeña encima."
+      },
+      "params": {
+        "machine": "ram"
+      },
+      "file": "plates/ram-tortoise.svg",
+      "format": "svg"
+    },
+    {
+      "id": "hegetor",
+      "label": {
+        "en": "Hegetor’s ram, level and raised.",
+        "es-MX": "El ariete de Hegétor, a nivel y levantado."
+      },
+      "params": {
+        "machine": "hegetor"
+      },
+      "file": "plates/hegetor.svg",
+      "format": "svg"
+    },
+    {
+      "id": "city-taker",
+      "label": {
+        "en": "The city-taker that stuck in the mud before Rhodes.",
+        "es-MX": "La tomaciudades que se atascó en el lodo ante Rodas."
+      },
+      "params": {
+        "machine": "helepolis"
+      },
+      "file": "plates/city-taker.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Six machines drawn to one scale, with a person of today’s height for comparison. The towers of Diades are sixty and a hundred and twenty cubits high and a fifth narrower at the top; with ten stories and twenty, each story comes to nine feet. His ram works under a roof with a small tower on it. Hegetor’s ram is a beam of a hundred and eighty feet that a hundred men could raise to strike a wall of a hundred. The city-taker was brought against Rhodes. Wheels, windows and the place where the ram hangs are our own.",
+      "es-MX": "Seis máquinas a una misma escala, con una persona de hoy para comparar. Las torres de Diades tienen sesenta y ciento veinte codos de alto y son un quinto más angostas arriba; con diez y veinte pisos, cada piso mide nueve pies. Su ariete trabaja bajo un techo con una torre pequeña encima. El ariete de Hegétor es una viga de ciento ochenta pies que cien hombres podían levantar para golpear un muro de cien. La tomaciudades se llevó contra Rodas. Las ruedas, las ventanas y el punto del que cuelga el ariete son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

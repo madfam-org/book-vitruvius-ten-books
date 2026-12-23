@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "hodometer",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/346",
+  "minHeightPx": 527,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "turns": {
+      "type": "number",
+      "min": 0,
+      "max": 2400,
+      "default": 900,
+      "step": 10
+    }
+  },
+  "plates": [
+    {
+      "id": "two-miles",
+      "label": {
+        "en": "After nine hundred turns two stones have fallen.",
+        "es-MX": "Después de novecientas vueltas han caído dos piedras."
+      },
+      "params": {},
+      "file": "plates/two-miles.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The counting part of a carriage. The wheel is four feet across and covers twelve and a half feet at each turn. One tooth on its hub moves an upright drum by one of four hundred teeth. So that drum goes round once in four hundred turns, which are five thousand feet, a Roman mile. Then its own long tooth, in red, pushes a flat drum on by one place, and a stone falls through the hole into a bronze bowl. By the measure of the circle we use now his mile would come out twenty-seven feet long.",
+      "es-MX": "La parte de un carruaje que cuenta. La rueda mide cuatro pies de lado a lado y avanza doce pies y medio en cada vuelta. Un diente en su cubo mueve un tambor vertical un diente de cuatrocientos. Así, ese tambor da una vuelta cada cuatrocientas, que son cinco mil pies: una milla romana. Entonces su diente largo, en rojo, empuja un tambor acostado un lugar, y una piedra cae por el agujero a un tazón de bronce. Con la medida del círculo que usamos hoy, su milla saldría veintisiete pies más larga."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

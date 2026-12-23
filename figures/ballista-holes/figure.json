@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "ballista-holes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/312",
+  "minHeightPx": 532,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "row": {
+      "type": "number",
+      "min": 1,
+      "max": 18,
+      "default": 12,
+      "step": 1
+    },
+    "rule": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "plates": [
+    {
+      "id": "hundred-and-sixty",
+      "label": {
+        "en": "A hundred and sixty pounds: twenty digits, twice the hole for twenty.",
+        "es-MX": "Ciento sesenta libras: veinte dedos, el doble que para veinte."
+      },
+      "params": {},
+      "file": "plates/hundred-and-sixty.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Each dot is one size of stone-thrower: along the bottom the weight of the stone, and up the side the breadth of the hole for its springs, in sixteenths of a foot. The green line starts from his ten digits for twenty pounds and grows as the cube root, so that eight times the stone asks for twice the hole. His eighteen numbers keep to it within a digit. The farthest off is the one for sixty pounds, which may be a copyist’s slip. Below, a stone of that weight and its hole are drawn at one scale.",
+      "es-MX": "Cada punto es un tamaño de máquina que lanza piedras: abajo, el peso de la piedra; a un lado, la anchura del agujero de sus haces, en dieciseisavos de pie. La línea verde parte de sus diez dedos para veinte libras y crece como la raíz cúbica, así que ocho veces la piedra pide dos veces el agujero. Sus dieciocho números la siguen con menos de un dedo de diferencia. El que más se aparta es el de sesenta libras, que puede ser un error de copista. Abajo, una piedra de ese peso y su agujero, a una misma escala."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

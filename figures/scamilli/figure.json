@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "scamilli",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "rise": {
+      "type": "number",
+      "min": 0,
+      "max": 24,
+      "default": 14,
+      "step": 1
+    },
+    "n": {
+      "type": "number",
+      "min": 1,
+      "max": 7,
+      "default": 7,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "seven-blocks",
+      "label": {
+        "en": "Seven blocks with their points on one line, and the course curved beneath them.",
+        "es-MX": "Siete bloques con las puntas en una línea, y debajo la hilada en curva."
+      },
+      "params": {},
+      "file": "plates/seven-blocks.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-level-course",
+      "label": {
+        "en": "With equal blocks the course is level.",
+        "es-MX": "Con bloques iguales la hilada queda a nivel."
+      },
+      "params": {
+        "rise": 0
+      },
+      "file": "plates/a-level-course.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A long course of stone, seen from the front and drawn with its rise made much larger. Two pointed blocks of equal height stand at the ends, and a mason sights along their tops. Blocks that are shorter toward the middle are set on the stones between. When every point is on the line of sight, the course rises along a curve. This is Burnouf’s explanation of the scamilli impares.",
+      "es-MX": "Una larga hilada de piedra vista de frente, con su elevación dibujada mucho mayor de lo que es. Dos bloques puntiagudos de igual altura están en los extremos, y el albañil mira a lo largo de sus puntas. Entre ellos se ponen bloques cada vez más cortos hacia el centro. Cuando todas las puntas quedan en la línea de la vista, la hilada sube en curva. Es la explicación de Burnouf de los scamilli impares."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

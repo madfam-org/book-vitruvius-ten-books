@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "tetrachords",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/212",
+  "minHeightPx": 366,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "enharmonic",
+        "chromatic",
+        "diatonic"
+      ],
+      "default": "diatonic"
+    }
+  },
+  "plates": [
+    {
+      "id": "three-classes",
+      "label": {
+        "en": "Three ways to fill a fourth: enharmonic, chromatic and diatonic.",
+        "es-MX": "Tres maneras de llenar una cuarta: enarmónica, cromática y diatónica."
+      },
+      "params": {},
+      "file": "plates/three-classes.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three lines of equal length, each a fourth, which is two tones and a half. The black notes at the ends never move. The two notes between them do. In the enharmonic they lie a quarter tone apart, close to the lower end. In the chromatic they lie a semitone apart. In the diatonic there is a semitone and then two whole tones. The small strokes mark quarter tones.",
+      "es-MX": "Tres líneas del mismo largo, cada una una cuarta, que son dos tonos y medio. Las notas negras de los extremos nunca se mueven. Las dos de en medio sí. En el enarmónico están a un cuarto de tono, cerca del extremo grave. En el cromático están a un semitono. En el diatónico hay un semitono y luego dos tonos enteros. Las rayitas marcan cuartos de tono."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

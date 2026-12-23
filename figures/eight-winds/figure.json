@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "eight-winds",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/340",
+  "minHeightPx": 566,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "hour": {
+      "type": "number",
+      "min": 24,
+      "max": 60,
+      "default": 40,
+      "step": 1
+    },
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 5,
+      "default": 5,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-eight-quarters",
+      "label": {
+        "en": "The finished figure: eight equal parts, and a wind in each.",
+        "es-MX": "La figura terminada: ocho partes iguales, y un viento en cada una."
+      },
+      "params": {},
+      "file": "plates/the-eight-quarters.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-two-shadows",
+      "label": {
+        "en": "The two shadows AB and AC are equal. The line that halves the angle between them points to the north.",
+        "es-MX": "Las dos sombras, AB y AC, son iguales. La línea que divide en dos su ángulo apunta al norte."
+      },
+      "params": {
+        "step": 1
+      },
+      "file": "plates/the-two-shadows.svg",
+      "format": "svg"
+    },
+    {
+      "id": "north-and-south",
+      "label": {
+        "en": "The arcs from B and C cross at D. DA gives the north at F and the south at E.",
+        "es-MX": "Los arcos desde B y C se cortan en D. DA da el norte en F y el sur en E."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/north-and-south.svg",
+      "format": "svg"
+    },
+    {
+      "id": "the-sixteenth-parts",
+      "label": {
+        "en": "G, H, I and K stand at a sixteenth part of the circle from E and F.",
+        "es-MX": "G, H, I y K están a una dieciseisava parte del círculo de E y F."
+      },
+      "params": {
+        "step": 3
+      },
+      "file": "plates/the-sixteenth-parts.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "North is above. An upright rod, the gnomon, stands at A. In the morning its shadow ends at B, and AB is the radius of a circle. In the afternoon the shadow touches the same circle at C. Equal arcs from B and C cross at D, and the line from D through A gives F, the north, and E, the south. G and H are set off at a sixteenth part of the circle on both sides of E, and I and K on both sides of F. What remains on each side is divided into three. The circle then has eight equal parts, one for each wind.",
+      "es-MX": "El norte está arriba. Una varilla vertical, el gnomon, está en A. Por la mañana su sombra termina en B, y AB es el radio de un círculo. Por la tarde la sombra toca el mismo círculo en C. Arcos iguales trazados desde B y C se cortan en D, y la línea de D por A da F, el norte, y E, el sur. G y H se marcan a una dieciseisava parte del círculo a ambos lados de E, y I y K a ambos lados de F. Lo que queda de cada lado se divide en tres. El círculo tiene entonces ocho partes iguales, una para cada viento."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

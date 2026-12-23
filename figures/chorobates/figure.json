@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "chorobates",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/220",
+  "minHeightPx": 375,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "tilt": {
+      "type": "number",
+      "min": -40,
+      "max": 40,
+      "default": 0,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "level",
+      "label": {
+        "en": "The chorobates: both plumb lines on their marks, and the water even with the rim.",
+        "es-MX": "El corobate: las dos plomadas en sus marcas, y el agua pareja con el borde."
+      },
+      "params": {},
+      "file": "plates/level.svg",
+      "format": "svg"
+    },
+    {
+      "id": "tilted",
+      "label": {
+        "en": "On sloping ground the lines leave their marks and the water runs to one end.",
+        "es-MX": "En suelo inclinado las plomadas se apartan de sus marcas y el agua corre a un extremo."
+      },
+      "params": {
+        "tilt": 30
+      },
+      "file": "plates/tilted.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A straightedge twenty feet long stands on two equal legs. Two plumb lines hang from it over marks, in red, on the crosspieces. When the ground is level, both hang on their marks. For windy days there is a groove along the top: poured full of water, it shows by its rim whether the instrument is level. The slider tilts the ground.",
+      "es-MX": "Una regla de veinte pies descansa sobre dos patas iguales. De ella cuelgan dos plomadas sobre unas marcas, en rojo, en los travesaños. Si el suelo está a nivel, las dos caen en sus marcas. Para los días de viento hay una ranura en la parte de arriba: llena de agua, muestra en su borde si el instrumento está a nivel. El control inclina el suelo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

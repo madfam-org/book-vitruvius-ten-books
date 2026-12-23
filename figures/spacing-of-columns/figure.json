@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "spacing-of-columns",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "kind": {
+      "type": "enum",
+      "values": [
+        "pycnostyle",
+        "systyle",
+        "eustyle",
+        "diastyle",
+        "araeostyle"
+      ],
+      "default": "eustyle"
+    },
+    "n": {
+      "type": "enum",
+      "values": [
+        "four",
+        "six",
+        "eight"
+      ],
+      "default": "six"
+    }
+  },
+  "plates": [
+    {
+      "id": "eustyle",
+      "label": {
+        "en": "Eustyle: 2¼ thicknesses between the columns, 3 in the middle. The front of six columns is 18.",
+        "es-MX": "Éustilo: 2¼ gruesos entre columnas, 3 en el centro. El frente de seis columnas mide 18."
+      },
+      "params": {},
+      "file": "plates/eustyle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "pycnostyle",
+      "label": {
+        "en": "Pycnostyle: 1½ between the columns, and ten thicknesses high.",
+        "es-MX": "Picnóstilo: 1½ entre columnas, y diez gruesos de alto."
+      },
+      "params": {
+        "kind": "pycnostyle"
+      },
+      "file": "plates/pycnostyle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "diastyle",
+      "label": {
+        "en": "Diastyle: three thicknesses between the columns.",
+        "es-MX": "Diástilo: tres gruesos entre columnas."
+      },
+      "params": {
+        "kind": "diastyle"
+      },
+      "file": "plates/diastyle.svg",
+      "format": "svg"
+    },
+    {
+      "id": "araeostyle",
+      "label": {
+        "en": "Araeostyle: columns too far apart for beams of stone.",
+        "es-MX": "Areóstilo: columnas demasiado separadas para vigas de piedra."
+      },
+      "params": {
+        "kind": "araeostyle",
+        "n": "four"
+      },
+      "file": "plates/araeostyle.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The front of a temple, with all measures in thicknesses of a column. The closer the columns stand, the more slender they are: with one and a half thicknesses between them the column is ten thicknesses high, with three it is eight and a half. The eustyle has two and a quarter between its columns and three in the middle. Its front is then exactly eleven and a half, eighteen, or twenty-four and a half thicknesses. For the araeostyle he gives no number: four is drawn.",
+      "es-MX": "El frente de un templo, con todas las medidas en gruesos de columna. Cuanto más juntas están las columnas, más esbeltas son: con un grueso y medio entre ellas la columna mide diez gruesos de alto; con tres, ocho y medio. El éustilo tiene dos y cuarto entre columnas y tres en el centro. Su frente es entonces exactamente de once y medio, dieciocho o veinticuatro y medio. Para el areóstilo no da número: se dibuja con cuatro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

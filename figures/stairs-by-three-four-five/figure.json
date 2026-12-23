@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "stairs-by-three-four-five",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/240",
+  "minHeightPx": 446,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 9,
+      "max": 15,
+      "default": 12,
+      "step": 1
+    },
+    "show": {
+      "type": "enum",
+      "values": [
+        "stairs",
+        "squares"
+      ],
+      "default": "stairs"
+    }
+  },
+  "plates": [
+    {
+      "id": "staircase",
+      "label": {
+        "en": "A staircase three parts high and four long, with a stringer of five.",
+        "es-MX": "Una escalera de tres partes de alto y cuatro de largo, con una viga de cinco."
+      },
+      "params": {},
+      "file": "plates/staircase.svg",
+      "format": "svg"
+    },
+    {
+      "id": "squares",
+      "label": {
+        "en": "Nine and sixteen make twenty-five.",
+        "es-MX": "Nueve y dieciséis hacen veinticinco."
+      },
+      "params": {
+        "show": "squares"
+      },
+      "file": "plates/squares.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three rules of three, four and five feet, joined at their ends, make a right angle, since nine and sixteen are twenty-five. A staircase is laid out by them. The height of the story is divided into three parts. Four such parts are measured along the ground, and the slanting beam under the steps, in red, is then five. A second view shows the three squares. The number of steps is ours: about nine inches for each.",
+      "es-MX": "Tres reglas de tres, cuatro y cinco pies, unidas por sus puntas, forman un ángulo recto, porque nueve y dieciséis son veinticinco. Con ellas se traza una escalera. La altura del piso se divide en tres partes. Se miden cuatro de esas partes en el suelo, y la viga inclinada bajo los peldaños, en rojo, tiene entonces cinco. Una segunda vista muestra los tres cuadrados. El número de peldaños es nuestro: unas nueve pulgadas para cada uno."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "diminution-of-columns",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/262",
+  "minHeightPx": 426,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "high": {
+      "type": "number",
+      "min": 12,
+      "max": 50,
+      "default": 24,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "twenty-four-feet",
+      "label": {
+        "en": "A column of 24 feet: seven parts at the bottom, six at the top.",
+        "es-MX": "Una columna de 24 pies: siete partes abajo y seis arriba."
+      },
+      "params": {},
+      "file": "plates/twenty-four-feet.svg",
+      "format": "svg"
+    },
+    {
+      "id": "fifteen-feet",
+      "label": {
+        "en": "A column of 15 feet: six parts at the bottom, five at the top.",
+        "es-MX": "Una columna de 15 pies: seis partes abajo y cinco arriba."
+      },
+      "params": {
+        "high": 15
+      },
+      "file": "plates/fifteen-feet.svg",
+      "format": "svg"
+    },
+    {
+      "id": "fifty-feet",
+      "label": {
+        "en": "A column of 50 feet: eight parts at the bottom, seven at the top.",
+        "es-MX": "Una columna de 50 pies: ocho partes abajo y siete arriba."
+      },
+      "params": {
+        "high": 50
+      },
+      "file": "plates/fifty-feet.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "At the left a column stands beside a person. At the right are its bottom and its top, enlarged and divided into equal parts. A column of fifteen feet has five sixths of its thickness at the top. One of fifty feet has seven eighths. The eye makes what is high look thinner, so the taller column is made less thin at the top.",
+      "es-MX": "A la izquierda hay una columna junto a una persona. A la derecha están su base y su parte alta, ampliadas y divididas en partes iguales. Una columna de quince pies conserva arriba cinco sextos de su grueso. Una de cincuenta conserva siete octavos. La vista adelgaza lo que está en alto, y por eso la columna más alta se adelgaza menos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

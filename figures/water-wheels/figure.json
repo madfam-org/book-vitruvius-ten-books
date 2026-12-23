@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-wheels",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/330",
+  "minHeightPx": 554,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "turn": {
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "default": 30,
+      "step": 1
+    },
+    "engine": {
+      "type": "enum",
+      "values": [
+        "drum",
+        "boxes",
+        "chain"
+      ],
+      "default": "drum"
+    }
+  },
+  "plates": [
+    {
+      "id": "drum",
+      "label": {
+        "en": "The drum: much water, raised to the axle.",
+        "es-MX": "El tambor: mucha agua, hasta el eje."
+      },
+      "params": {},
+      "file": "plates/drum.svg",
+      "format": "svg"
+    },
+    {
+      "id": "boxes",
+      "label": {
+        "en": "The wheel with boxes: raised to the top.",
+        "es-MX": "La rueda con cajas: hasta lo alto."
+      },
+      "params": {
+        "engine": "boxes"
+      },
+      "file": "plates/boxes.svg",
+      "format": "svg"
+    },
+    {
+      "id": "chain",
+      "label": {
+        "en": "The chain with buckets: raised from any depth.",
+        "es-MX": "La cadena con cubetas: desde cualquier hondura."
+      },
+      "params": {
+        "engine": "chain"
+      },
+      "file": "plates/chain.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Three engines trodden by men. In the drum, eight boards make eight compartments. Each takes water through a slit in the rim, carries it round and lets it out by a hole beside the axle, so it lifts much but only half the height of the wheel. A wheel with boxes on its rim carries less but tips it out at the top. For a deeper place a double chain with buckets hangs over the axle. How full each compartment is, and the number of boxes and buckets, are our own.",
+      "es-MX": "Tres máquinas movidas por hombres que las pisan. En el tambor, ocho tablas forman ocho compartimientos. Cada uno toma agua por una ranura del borde, la lleva y la suelta por un agujero junto al eje; así levanta mucha, pero sólo a media altura de la rueda. Una rueda con cajas en el borde lleva menos, pero la vierte arriba. Para un lugar más hondo, una cadena doble con cubetas cuelga del eje. Qué tan lleno va cada compartimiento y el número de cajas y cubetas son nuestros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

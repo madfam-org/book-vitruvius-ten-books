@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "phases-of-the-moon",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 479,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "day": {
+      "type": "number",
+      "min": 1,
+      "max": 28,
+      "default": 7,
+      "step": 1
+    },
+    "who": {
+      "type": "enum",
+      "values": [
+        "aristarchus",
+        "berosus"
+      ],
+      "default": "aristarchus"
+    }
+  },
+  "plates": [
+    {
+      "id": "seventh-day",
+      "label": {
+        "en": "On the seventh day half of the moon’s disc is bright.",
+        "es-MX": "El séptimo día brilla la mitad del disco de la luna."
+      },
+      "params": {},
+      "file": "plates/seventh-day.svg",
+      "format": "svg"
+    },
+    {
+      "id": "berosus",
+      "label": {
+        "en": "Berosus: a ball with one shining half, which turns toward the sun.",
+        "es-MX": "Beroso: una esfera con una mitad brillante, que se vuelve hacia el sol."
+      },
+      "params": {
+        "who": "berosus",
+        "day": 11
+      },
+      "file": "plates/berosus.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The earth is in the middle and the sun far off at the right. The moon goes round the earth in a month, and at the top right is what we see of her. Aristarchus says that she is a mirror and that the half toward the sun is lighted. Berosus says that one half of her ball shines by itself and that the sun draws this half to him. Both give the same picture on every day; only the cause is different. Aristarchus was right.",
+      "es-MX": "La tierra está en medio y el sol muy lejos a la derecha. La luna da la vuelta a la tierra en un mes, y arriba a la derecha está lo que vemos de ella. Aristarco dice que es un espejo y que se ilumina la mitad que mira al sol. Beroso dice que media esfera brilla por sí misma y que el sol atrae hacia sí esa mitad. Los dos dan la misma imagen cada día; sólo cambia la causa. Aristarco tenía razón."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "catapult",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/356",
+  "minHeightPx": 539,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "arrow": {
+      "type": "number",
+      "min": 18,
+      "max": 54,
+      "default": 27,
+      "step": 9
+    }
+  },
+  "plates": [
+    {
+      "id": "three-inch",
+      "label": {
+        "en": "An arrow of twenty-seven inches and an engine with holes of three.",
+        "es-MX": "Una flecha de veintisiete pulgadas y una máquina con agujeros de tres."
+      },
+      "params": {},
+      "file": "plates/three-inch.svg",
+      "format": "svg"
+    },
+    {
+      "id": "six-inch",
+      "label": {
+        "en": "Twice the arrow: twice the engine.",
+        "es-MX": "El doble de flecha: el doble de máquina."
+      },
+      "params": {
+        "arrow": 54
+      },
+      "file": "plates/six-inch.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A catapult from the front, and from the side beside a person. Everything follows from the arrow. The hole through which the springs of sinew are stretched is a ninth of its length, and each part is so many holes: side posts four high, arms seven long, a pipe of nineteen, a stand of twelve. When the arrow is longer the whole engine grows with it. Where along the pipe the frame and the stand are fixed is our own.",
+      "es-MX": "Una catapulta de frente, y de lado junto a una persona. Todo sale de la flecha. El agujero por el que se tensan los haces de tendón mide un noveno de su largo, y cada parte es tantos agujeros: montantes de cuatro de alto, brazos de siete, un canal de diecinueve, un pie de doce. Si la flecha es más larga, toda la máquina crece con ella. En qué punto del canal van el marco y el pie es nuestro."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

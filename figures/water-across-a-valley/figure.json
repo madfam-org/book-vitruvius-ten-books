@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "water-across-a-valley",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 441,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "deep": {
+      "type": "number",
+      "min": 30,
+      "max": 120,
+      "default": 90,
+      "step": 1
+    },
+    "way": {
+      "type": "enum",
+      "values": [
+        "venter",
+        "elbow"
+      ],
+      "default": "venter"
+    }
+  },
+  "plates": [
+    {
+      "id": "venter",
+      "label": {
+        "en": "A pipe across a valley, with a level stretch, the venter, at the bottom.",
+        "es-MX": "Un tubo a través de un valle, con un tramo a nivel, el venter, en el fondo."
+      },
+      "params": {},
+      "file": "plates/venter.svg",
+      "format": "svg"
+    },
+    {
+      "id": "elbow",
+      "label": {
+        "en": "With only an elbow at the bottom the water bursts the pipe.",
+        "es-MX": "Con sólo un codo en el fondo, el agua revienta el tubo."
+      },
+      "params": {
+        "way": "elbow"
+      },
+      "file": "plates/elbow.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A pipe carries water from a source over a valley to a city that lies a little lower. The thin blue lines show how far the pipe lies below the source, and so how hard the water presses. On the bottom a low wall with arches keeps the pipe level for a long way: that is the venter, the belly. If the pipe only makes an elbow there, it bursts.",
+      "es-MX": "Un tubo lleva agua desde una fuente, a través de un valle, hasta una ciudad algo más baja. Las líneas azules delgadas muestran cuánto baja el tubo respecto de la fuente, y así cuánto aprieta el agua. En el fondo, un muro bajo con arcos mantiene el tubo a nivel un buen trecho: es el venter, el vientre. Si ahí el tubo sólo hace un codo, revienta."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

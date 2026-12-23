@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "the-heaven-as-a-harp",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/232",
+  "minHeightPx": 390,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "to": {
+      "type": "number",
+      "min": 5,
+      "max": 95,
+      "default": 50,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "harp",
+      "label": {
+        "en": "The triangle N, S, P, strung like a harp between the horizon and the pole.",
+        "es-MX": "El triángulo N, S, P, encordado como un arpa entre el horizonte y el polo."
+      },
+      "params": {},
+      "file": "plates/harp.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "N is the north of the horizon, S the south, and P the pole of the sky. The line from S up to P makes a triangle with the horizon, like a harp lying on its side. Strings near S are short, and strings near P are long. From this he explains why the voices of southern nations should be high and those of northern ones deep. It is a pretty comparison and not a fact.",
+      "es-MX": "N es el norte del horizonte, S el sur y P el polo del cielo. La línea de S a P forma con el horizonte un triángulo, como un arpa acostada. Las cuerdas cercanas a S son cortas, y las cercanas a P son largas. Con esto explica él por qué las voces de los pueblos del sur serían agudas y las del norte graves. Es una comparación bonita y no un hecho."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

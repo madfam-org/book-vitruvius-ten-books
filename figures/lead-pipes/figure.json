@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "lead-pipes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/236",
+  "minHeightPx": 395,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "size": {
+      "type": "number",
+      "min": 1,
+      "max": 10,
+      "default": 8,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "fifty",
+      "label": {
+        "en": "The pipe called a fifty, from a plate fifty digits broad.",
+        "es-MX": "El tubo llamado cincuenta, de una plancha de cincuenta dedos."
+      },
+      "params": {},
+      "file": "plates/fifty.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A lead pipe is named from the breadth of the plate, in digits, before it is rolled. The chart sets the weight of a ten-foot length against that breadth. All ten sizes lie on one line, twelve pounds for each digit, so all have the same thickness of metal. Only the eight, at a hundred pounds, is a little off the line, which would ask for ninety-six.",
+      "es-MX": "Un tubo de plomo toma su nombre de la anchura de la plancha, en dedos, antes de enrollarla. La gráfica compara el peso de un tramo de diez pies con esa anchura. Los diez tamaños están en una línea, doce libras por dedo, así que todos tienen el mismo grueso de metal. Sólo el de ocho, con cien libras, se aparta un poco de la línea, que pediría noventa y seis."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

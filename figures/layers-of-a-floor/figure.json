@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "layers-of-a-floor",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/268",
+  "minHeightPx": 479,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 6,
+      "default": 6,
+      "step": 1
+    },
+    "where": {
+      "type": "enum",
+      "values": [
+        "inside",
+        "open"
+      ],
+      "default": "inside"
+    }
+  },
+  "plates": [
+    {
+      "id": "in-the-house",
+      "label": {
+        "en": "A floor in the house: boards, straw, stones, broken stone, tile and pavement.",
+        "es-MX": "Un piso en la casa: tablas, paja, piedras, piedra quebrada, teja y pavimento."
+      },
+      "params": {},
+      "file": "plates/in-the-house.svg",
+      "format": "svg"
+    },
+    {
+      "id": "in-the-open",
+      "label": {
+        "en": "A floor in the open air has crossed boards and a foot of broken stone.",
+        "es-MX": "Un piso a la intemperie lleva tablas cruzadas y un pie de piedra quebrada."
+      },
+      "params": {
+        "where": "open"
+      },
+      "file": "plates/in-the-open.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A floor cut across, built up layer by layer from the joists. In the house: boards, straw to keep the lime off the wood, stones as large as the hand can hold, beaten broken stone three quarters of a foot thick, six digits of pounded tile, and the pavement. In the open air the boards are doubled and crossed, the broken stone is a foot thick, and the whole slopes two digits in ten feet. He gives sizes for the broken stone, the tile and the large cubes; the other layers are ours.",
+      "es-MX": "Un piso cortado, construido capa por capa desde las viguetas. En la casa: tablas, paja para que la cal no toque la madera, piedras del tamaño de la mano, piedra quebrada y apisonada de tres cuartos de pie, seis dedos de teja molida, y el pavimento. A la intemperie las tablas son dobles y cruzadas, la piedra quebrada tiene un pie, y todo baja dos dedos en diez pies. Él da medidas para la piedra quebrada, la teja y los cubos grandes; las otras capas son nuestras."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

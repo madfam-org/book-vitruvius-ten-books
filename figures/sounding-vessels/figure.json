@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "sounding-vessels",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/284",
+  "minHeightPx": 499,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "nth": {
+      "type": "number",
+      "min": 1,
+      "max": 7,
+      "default": 1,
+      "step": 1
+    },
+    "range": {
+      "type": "enum",
+      "values": [
+        "enharmonic",
+        "chromatic",
+        "diatonic"
+      ],
+      "default": "enharmonic"
+    }
+  },
+  "plates": [
+    {
+      "id": "small-theatre",
+      "label": {
+        "en": "Thirteen niches: the highest notes at the ends, the lowest in the middle.",
+        "es-MX": "Trece nichos: las notas más agudas en los extremos, la más grave en medio."
+      },
+      "params": {},
+      "file": "plates/small-theatre.svg",
+      "format": "svg"
+    },
+    {
+      "id": "highest-range",
+      "label": {
+        "en": "In the highest range of a large theatre, mese stands in the middle.",
+        "es-MX": "En la fila más alta de un teatro grande, la mese está en medio."
+      },
+      "params": {
+        "range": "diatonic",
+        "nth": 7
+      },
+      "file": "plates/highest-range.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The seats of a theatre from above, with the stage on top. Half-way up are thirteen niches with bronze vessels turned upside down. The same note stands at both ends, and the lowest in the middle. The slider goes from the ends to the middle, and the ladder below shows how high each note lies. Most steps are a fourth, five semitones. A large theatre has three such ranges, one for each class of modes.",
+      "es-MX": "Los asientos de un teatro vistos desde arriba, con la escena en lo alto. A media altura hay trece nichos con vasos de bronce puestos boca abajo. La misma nota está en los dos extremos, y la más grave en medio. El control va de los extremos al centro, y la escala de abajo muestra la altura de cada nota. Casi todos los pasos son de una cuarta, cinco semitonos. Un teatro grande tiene tres de estas filas, una por cada clase de modos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

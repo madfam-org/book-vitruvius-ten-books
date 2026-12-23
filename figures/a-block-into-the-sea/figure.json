@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "a-block-into-the-sea",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "372/230",
+  "minHeightPx": 387,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "step": {
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "default": 4,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "the-fall",
+      "label": {
+        "en": "The sand is washed out, and the block falls into the sea.",
+        "es-MX": "La arena se va con las olas, y el bloque cae al mar."
+      },
+      "params": {},
+      "file": "plates/the-fall.svg",
+      "format": "svg"
+    },
+    {
+      "id": "on-the-sand",
+      "label": {
+        "en": "The block is built on sand held by a thin wall, and dries for two months.",
+        "es-MX": "El bloque se construye sobre arena sujeta por un muro delgado, y se seca dos meses."
+      },
+      "params": {
+        "step": 2
+      },
+      "file": "plates/on-the-sand.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Five steps, seen from the side. At the shore a platform slopes to the water. A thin wall is set at its edge and the hollow filled with sand up to the level. A block of concrete is built upon the sand and dries for two months. The wall is then cut away, the waves carry off the sand, and the block falls into the sea.",
+      "es-MX": "Cinco pasos, vistos de lado. En la orilla una plataforma baja hacia el agua. En su borde se pone un muro delgado y el hueco se llena de arena hasta el nivel. Sobre la arena se construye un bloque de concreto, que se seca durante dos meses. Luego se corta el muro, las olas se llevan la arena y el bloque cae al mar."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
